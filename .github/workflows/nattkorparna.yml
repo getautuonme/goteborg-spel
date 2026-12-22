@@ -1,0 +1,90 @@
+name: Backatorp – Nattkorparna
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'web/nattkorparna/**'
+      - '.github/workflows/nattkorparna.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: backatorp-pages
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'getautuonme/goteborg-spel' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Kontrollera och packa upp testad version
+        run: |
+          set -euo pipefail
+          mkdir dist
+          cat web/nattkorparna/index.html.gz.[0-9][0-9] > "$RUNNER_TEMP/index.html.gz"
+          echo "4b20ee83a1bea3664f8d415172fda4d0362fdca2a611aff54aa045722a2922d1  $RUNNER_TEMP/index.html.gz" | sha256sum -c -
+          gzip -dc "$RUNNER_TEMP/index.html.gz" > dist/index.html
+          cp web/nattkorparna/credits.txt dist/
+          python3 - <<'PY'
+          import base64, gzip, hashlib, json, re
+          from pathlib import Path
+          page = Path("dist/index.html").read_bytes()
+          assert hashlib.sha256(page).hexdigest() == "dbdb67b6d59cb19e1d8777680ba939535490b8eab2fb7ede209d77e3943a6284"
+          assert hashlib.sha256(Path("dist/credits.txt").read_bytes()).hexdigest() == "c639c6a6f423fdcd764c18640c958029bea66471b8a0337841b489e5aaff979d"
+          assert b"connect-src blob: data:;" in page
+          def check_offline(data):
+              assert not re.search(rb'api\.cesium\.com|tile\.googleapis|ion-runtime|eyJ[\w-]{10,}\.|<script src=', data, re.I)
+          check_offline(page)
+          entries = json.loads(page.split(b'<script id="payload" type="application/json">', 1)[1].split(b'</script>', 1)[0])
+          assert len(entries) == len(set(e[0] for e in entries)) == 75
+          for name, mime, zipped, length, encoded in entries:
+              asset = base64.b64decode(encoded, validate=True)
+              if zipped:
+                  asset = gzip.decompress(asset)
+              assert len(asset) == length
+          modules = gzip.decompress(base64.b64decode(page.split(b"new TextDecoder().decode(await decode('", 1)[1].split(b"'", 1)[0]))
+          check_offline(modules)
+          sources = json.loads(modules)
+          assert all("sommar/src/"+m+".ts" in sources for m in ("main","byte","fynd","uppdrag","fyndmodell"))
+          assert b"ELIMINERAD" in page or b"ELIMINERAD" in modules
+          print("Backatorp OK", len(entries), "assets", len(sources), "modules")
+          PY
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+          retention-days: 1
+  publish:
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+  confirm:
+    needs: publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verifiera exakt HTML och källor utan att starta några spelsessioner
+        run: |
+          set -euo pipefail
+          for attempt in {1..12}; do
+            url="https://getautuonme.github.io/goteborg-spel/"
+            if curl -fsSL --max-time 50 "${url}?v=$GITHUB_SHA" -o index.html && \
+               curl -fsSL --max-time 15 "${url}credits.txt?v=$GITHUB_SHA" -o credits.txt && \
+               echo "dbdb67b6d59cb19e1d8777680ba939535490b8eab2fb7ede209d77e3943a6284  index.html" | sha256sum -c - && \
+               echo "c639c6a6f423fdcd764c18640c958029bea66471b8a0337841b489e5aaff979d  credits.txt" | sha256sum -c -; then
+              exit 0
+            fi
+            sleep 8
+          done
+          exit 1
