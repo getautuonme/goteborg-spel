@@ -1,0 +1,114 @@
+name: Backatorp
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: backatorp-pages
+  cancel-in-progress: false
+jobs:
+  test:
+    permissions:
+      contents: read
+      pages: read
+    if: github.repository == 'getautuonme/goteborg-spel' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Kontrollera källor innan bygget
+        env:
+          CESIUM_ION_TOKEN: ${{ secrets.CESIUM_ION_TOKEN }}
+        run: node scripts/check-source.mjs
+      - run: |
+          npm ci
+          python -m pip install -r requirements.txt
+          npm run data
+          python scripts/audit.py
+          python -B tests/credits.py
+          python -B tests/city.py
+          python scripts/credits.py
+          python scripts/geo.py --download
+          npm test
+          npm run build
+          mkdir -p dist/draco
+          cp node_modules/three/examples/jsm/libs/draco/gltf/{draco_decoder.js,draco_decoder.wasm,draco_wasm_wrapper.js} dist/draco/
+          npx playwright install --with-deps chromium
+      - name: Prova produktionsbygget
+        run: |
+          python -m http.server 4173 --directory dist &
+          until curl -sf http://127.0.0.1:4173/ > /dev/null; do sleep 1; done
+          npm run smoke
+          python tests/lanes.py
+          node tests/roads.mjs
+          node tests/photo-roads.mjs
+          node tests/check-views.mjs
+          node tests/release-e.mjs
+          python scripts/offline.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lokal-kontroll
+          path: results
+      - name: Skapa begränsad webbkonfiguration efter offlineprovet
+        env:
+          CESIUM_ION_TOKEN: ${{ secrets.CESIUM_ION_TOKEN }}
+        run: node scripts/check-source.mjs --stage
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  publish:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+  verify:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci && npx playwright install --with-deps chromium
+      - name: Verifiera den faktiska länken
+        env:
+          URL: ${{ needs.publish.outputs.url }}
+        run: |
+          curl -fsSL --retry 5 --retry-all-errors "$URL" >/dev/null
+          npm run smoke -- "$URL"
+      - name: Ett spelprov med projektets faktiska Referer, högst en ion-session
+        if: github.run_attempt == '1'
+        env:
+          URL: ${{ needs.publish.outputs.url }}
+          HAS_ION: ${{ secrets.CESIUM_ION_TOKEN != '' }}
+        run: |
+          if [ "$HAS_ION" = "true" ]; then
+            node tests/check-views.mjs --live
+          else
+            echo "Ingen nyckel. Endast reservgrafiken har verifierats." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: publicerade-vyer-och-matningar
+          path: results

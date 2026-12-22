@@ -1,0 +1,202 @@
+{
+ "01-Starthuset.jpg": {
+  "nr": 22,
+  "typ": "spel",
+  "betyg": 4,
+  "skäl": [
+   "Två buskar vid entrén ser svävande ut.",
+   "Alla rutor har samma mörka ton.",
+   "Asfaltssprickan ser ut som ett kantigt pennstreck."
+  ]
+ },
+ "02-Infarten.jpg": {
+  "nr": 32,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Bilens front ser ut att sväva över kantstenen.",
+   "Lyktorna är förenklade mörka kulor.",
+   "Gräset växer i två märkligt raka rader."
+  ]
+ },
+ "03-Bleks-vast.jpg": {
+  "nr": 12,
+  "typ": "spel",
+  "betyg": 1,
+  "skäl": [
+   "En rad röda ribbor sticker upp i himlen.",
+   "Häcken till höger har identiska sektioner.",
+   "Fönstren är lika mörka oavsett läge."
+  ]
+ },
+ "04-Bleks-syd.jpg": {
+  "nr": 37,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Häckens stammar upprepas exakt till vänster.",
+   "Buskarna ser ut att stå på själva kantstenen.",
+   "Alla fönsterrutor är jämnt mörka."
+  ]
+ },
+ "05-Bleks-ost.jpg": {
+  "nr": 17,
+  "typ": "spel",
+  "betyg": 1,
+  "skäl": [
+   "Svarta streck svävar ovanför taket till vänster.",
+   "Horisonten har en vit glipa.",
+   "Den röda fasaden ser ut som en enfärgad skiva."
+  ]
+ },
+ "06-Gras.jpg": {
+  "nr": 28,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Lövmönstret i högra trädet är spegelsymmetriskt.",
+   "Fönstrens skuggor upprepas exakt.",
+   "Kantstenen är en enda lång skarp remsa."
+  ]
+ },
+ "07-Forskolan.jpg": {
+  "nr": 33,
+  "typ": "spel",
+  "betyg": 1,
+  "skäl": [
+   "Takpannorna slutar i luften vid nocken.",
+   "Garagegaveln är en slät grå skiva.",
+   "Marken skiftar färg i kantiga flak."
+  ]
+ },
+ "08-Radhusen.jpg": {
+  "nr": 38,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Gräset ligger som en slät matta mellan husen.",
+   "Trädet till vänster har platta grenvåningar.",
+   "Garagelängan har fyra identiska portar utan handtag."
+  ]
+ },
+ "09-Skolan.jpg": {
+  "nr": 18,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Takteckningen ligger lös ovanför gaveln.",
+   "Fönstren är mörka och saknar speglingar.",
+   "Gräset ser ut som en slät heltäckningsmatta."
+  ]
+ },
+ "10-Kapers.jpg": {
+  "nr": 4,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Gräset flyter ihop med asfalten nere till vänster.",
+   "Kantstenen är en obruten skarp list.",
+   "Garagets gavel är nästan helt slät."
+  ]
+ },
+ "11-Rems-vast.jpg": {
+  "nr": 21,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Garagets gula gavel saknar ytdetaljer.",
+   "Häcken till höger består av upprepade smala buskar.",
+   "Kantstenen knäcker tvärt vid uppfarten."
+  ]
+ },
+ "12-Rems-ost.jpg": {
+  "nr": 30,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Gångbanans kant är både taggig och utsmetad.",
+   "Samtliga fönster saknar omgivningsreflexer.",
+   "Entrén saknar gång från den närliggande stigen."
+  ]
+ },
+ "13-Lustigs.jpg": {
+  "nr": 39,
+  "typ": "spel",
+  "betyg": 1,
+  "skäl": [
+   "Gräskullen täcker halva garageporten.",
+   "Träden vid horisonten är bleka silhuetter med tvärt slut.",
+   "Trädens blad bildar speglade mönster."
+  ]
+ },
+ "14-Dubbels.jpg": {
+  "nr": 16,
+  "typ": "spel",
+  "betyg": 1,
+  "skäl": [
+   "Röda ribbor hänger fritt ovanför vänstra taket.",
+   "Varje fönster har samma blåsvarta glas.",
+   "Gräsremsan längs huset saknar synliga strån."
+  ]
+ },
+ "15-Langs.jpg": {
+  "nr": 25,
+  "typ": "spel",
+  "betyg": 1,
+  "skäl": [
+   "Kantstenen överlappar sig vid högra hörnet.",
+   "Trädets blad sitter på platta skivor.",
+   "Gräset tonar ut i den bruna marken."
+  ]
+ },
+ "16-Plockerotegatan.jpg": {
+  "nr": 31,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Gångbanans kanter löses upp i gräset.",
+   "Samma smala trädkronor återkommer till höger.",
+   "Häckarna till vänster är likformiga block."
+  ]
+ },
+ "17-Skogsstigen.jpg": {
+  "nr": 26,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Stigens båda kanter är sågtandade.",
+   "Lövklasar svävar fritt uppe till höger.",
+   "Trädstammarna slutar tvärt i gräset."
+  ]
+ },
+ "18-Skalltorpsvagen.jpg": {
+  "nr": 40,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Mittlinjens streck är suddiga och vågiga.",
+   "Närmaste trädet har en lodrät skarv genom kronan.",
+   "Gräset är platt och detaljlöst runt lyktstolparna."
+  ]
+ },
+ "19-Hallplatsen.jpg": {
+  "nr": 5,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Träden har likadana pelarformade kronor.",
+   "Stigen till vänster har kantiga knäckar.",
+   "Gräset ser målat ut runt stolparna."
+  ]
+ },
+ "20-Plockerotegatan-norr.jpg": {
+  "nr": 13,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Samma två trädkronor återkommer längs vägen.",
+   "Stammarna är jämntjocka stolpar.",
+   "Gångvägen flyter ihop med gräset."
+  ]
+ }
+}

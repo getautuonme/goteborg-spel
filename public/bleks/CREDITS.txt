@@ -1,0 +1,12 @@
+Texture and environment sources, CC0, Poly Haven (https://polyhaven.com/license)
+https://polyhaven.com/a/yellow_brick
+https://polyhaven.com/a/fine_grained_wood
+https://polyhaven.com/a/asphalt_04
+https://polyhaven.com/a/rectangular_paving
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/a/bark_brown_02
+https://polyhaven.com/a/clay_roof_tiles_02
+https://polyhaven.com/a/denim_fabric_03
+https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+Basis Universal transcoder from Three.js examples, Apache 2.0, https://github.com/BinomialLLC/basis_universal
+Original meshes generated locally using Blender 4.3.2 and scripts in art/.

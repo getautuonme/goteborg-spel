@@ -1,0 +1,95 @@
+building 1184 inside, 1184 including fringe
+40 samples, max deviation 0.0
+highway 808 inside, 808 including fringe
+40 samples, max deviation 0.0
+Drivable surface excludes polygons at ground level. Trimmed m2 742.5
+No mapped road centre runs through a solid wall. No tree stem on a road.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> node --test tests/*.test.mjs
+
+✔ Husregistret bär alla originalpolygoner, källa och säkerhet (369.99529ms)
+✔ Blender GLB och KTX2 i rätt format och upplösning (1611.742686ms)
+✔ Fem detaljvyer och tjugo fasta vyer på 1,63 meter (2.288577ms)
+✔ Alla sexton terrängrutor har vägkanter och skogen har blad- och barrprofiler (98.280297ms)
+✔ Takpannor ligger på varje verkligt takfall och högst 36 mm över ytan (738.761772ms)
+✔ Portar med känd anslutning sitter på infartens slutpunkt (41.118108ms)
+using deprecated parameters for the initialization function; pass a single object instead
+Bot 747 747 [ 18.068552017211914, -9.142030715942383 ] undefined 2525 m
+✔ Rapier testbil via Grås, Plockerotegatan, skolans tillfart, Skälltorpsvägen och hem (2218.631685ms)
+using deprecated parameters for the initialization function; pass a single object instead
+Största positiva glapp under husvägg 0.07028871509803025
+✔ Start, mark, garage, infart och första E (113.129937ms)
+✔ Önskade platser, gatunamn och kartfiler (9.067263ms)
+✔ Mjuk kant (62.367507ms)
+✔ Markkontakt under väggar och träd, även kring genomgångar (266.072614ms)
+✔ Ett garage, husets nordvägg och häcken stoppar spelaren (76.038558ms)
+✔ Markens fyra kanaler skiljer vägkant och kontakt vid byggnader i samtliga rutor (2717.821737ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3182.265433
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> build
+> tsc --noEmit && vite build --base=./
+
+vite v7.2.2 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           1.95 kB │ gzip:     1.04 kB
+dist/assets/index-Fsx0XUJb.css            3.01 kB │ gzip:     1.26 kB
+dist/assets/spark.module-Djf_E1ul.js  2,672.62 kB │ gzip:   938.63 kB
+dist/assets/index-BHnBMOCq.js         2,916.01 kB │ gzip: 1,025.64 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.79s
+warning using deprecated parameters for the initialization function; pass a single object instead
+READY [
+  12025.699999999255,
+  { frame: 72, calls: 19, triangles: 14160, points: 0, lines: 0 }
+]
+01-Starthuset 27258 { frame: 73, calls: 168, triangles: 785465, points: 0, lines: 0 }
+02-Infarten 9214 { frame: 74, calls: 216, triangles: 826645, points: 0, lines: 0 }
+03-Bleks-vast 3779 { frame: 75, calls: 93, triangles: 274338, points: 0, lines: 0 }
+04-Bleks-syd 3902 { frame: 76, calls: 121, triangles: 311263, points: 0, lines: 0 }
+05-Bleks-ost 5259 { frame: 77, calls: 120, triangles: 398932, points: 0, lines: 0 }
+06-Gras 4298 { frame: 78, calls: 110, triangles: 231608, points: 0, lines: 0 }
+07-Forskolan 2276 { frame: 79, calls: 99, triangles: 225402, points: 0, lines: 0 }
+08-Radhusen 5436 { frame: 80, calls: 92, triangles: 273575, points: 0, lines: 0 }
+09-Skolan 4829 { frame: 81, calls: 125, triangles: 291231, points: 0, lines: 0 }
+10-Kapers 2702 { frame: 82, calls: 94, triangles: 130700, points: 0, lines: 0 }
+11-Rems-vast 4304 { frame: 83, calls: 144, triangles: 352870, points: 0, lines: 0 }
+12-Rems-ost 3633 { frame: 84, calls: 125, triangles: 256063, points: 0, lines: 0 }
+13-Lustigs 2924 { frame: 85, calls: 137, triangles: 152061, points: 0, lines: 0 }
+14-Dubbels 5974 { frame: 86, calls: 129, triangles: 423123, points: 0, lines: 0 }
+15-Langs 3679 { frame: 87, calls: 99, triangles: 286289, points: 0, lines: 0 }
+16-Plockerotegatan 3714 { frame: 88, calls: 103, triangles: 141654, points: 0, lines: 0 }
+17-Skogsstigen 4856 { frame: 89, calls: 81, triangles: 172677, points: 0, lines: 0 }
+18-Skalltorpsvagen 2697 { frame: 90, calls: 110, triangles: 101372, points: 0, lines: 0 }
+19-Hallplatsen 3839 { frame: 91, calls: 91, triangles: 162592, points: 0, lines: 0 }
+20-Plockerotegatan-norr 3264 { frame: 92, calls: 118, triangles: 228357, points: 0, lines: 0 }
+ready 11843.5
+{ ms: 11843.5, fps: 0.18061124402246062, errors: [] }
+01-Starthuset
+02-Infarten
+03-Slingan
+04-Batsman-Gras
+05-Plockerotegatan
+06-Backatorpsskolan
+07-Radhus
+08-Skogsstig
+09-Skalltorpsvagen
+10-Backatorp
+Errors []
+AssertionError [ERR_ASSERTION]: Mätningen når inte 30 bilder/s

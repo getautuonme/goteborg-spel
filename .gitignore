@@ -1,0 +1,14 @@
+node_modules/
+.cache/
+public/world/
+dist/
+results/
+__pycache__/
+
+foton/*
+!foton/README.md
+
+# Steg E. Endast Actions fyller i webbläsarens konfiguration i dist/.
+.env
+.env.*
+ion-runtime.json

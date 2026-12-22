@@ -1,0 +1,202 @@
+{
+ "01-Starthuset.jpg": {
+  "nr": 27,
+  "typ": "spel",
+  "betyg": 4,
+  "skäl": [
+   "Häcken fortsätter tvärs över entrégången",
+   "Alla fönster har samma matta blågrå glas",
+   "Sprickan i gatan är en tunn kantig linje"
+  ]
+ },
+ "02-Infarten.jpg": {
+  "nr": 33,
+  "typ": "spel",
+  "betyg": 4,
+  "skäl": [
+   "Bilens kantiga front har mörka släta strålkastare",
+   "Häckens bladmönster upprepas",
+   "Bilens skugga tycks lossna från framhjulen"
+  ]
+ },
+ "03-Bleks-vast.jpg": {
+  "nr": 20,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Häckens stammar upprepas med jämna avstånd",
+   "Stolpen står mitt i kantstenen",
+   "Höger fasad saknar materialdetaljer"
+  ]
+ },
+ "04-Bleks-syd.jpg": {
+  "nr": 37,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Vänstra häcken ser ut att sväva över kantstenen",
+   "Högra häckarna är raka lådor",
+   "Fönstren uppför backen är platta blå fält"
+  ]
+ },
+ "05-Bleks-ost.jpg": {
+  "nr": 8,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Vit springa längs horisonten",
+   "Samma grenverk upprepas i häcken",
+   "Röda fasaden är helt slät med sylvasst hörn"
+  ]
+ },
+ "06-Gras.jpg": {
+  "nr": 18,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Högra trädet har kantiga bladskivor",
+   "Fönstren har exakt samma glas och skuggor",
+   "Gruset tonar jämnt över i gräset"
+  ]
+ },
+ "07-Forskolan.jpg": {
+  "nr": 32,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Gaveln är ett enda mörkgrått fält",
+   "Marken skiftar färg längs en kantig gräns",
+   "Rutorna är svarta rektanglar utan reflexer"
+  ]
+ },
+ "08-Radhusen.jpg": {
+  "nr": 34,
+  "typ": "spel",
+  "betyg": 1,
+  "skäl": [
+   "Svart balk skär tvärs genom bilden",
+   "Närmaste väggen saknar synlig struktur",
+   "Trädet bakom balken har stora trekantiga blad"
+  ]
+ },
+ "09-Skolan.jpg": {
+  "nr": 7,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Skylten hänger utan fästen framför fönstren",
+   "Alla rutor är ogenomskinligt blågrå",
+   "Gräset ser ut som en helt slät matta"
+  ]
+ },
+ "10-Kapers.jpg": {
+  "nr": 39,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Gräs täcker infarten till garageportarna",
+   "Släta materiallösa garagegavlar",
+   "Vänstra kantstenen slutar tvärt vid utsmetad gräskant"
+  ]
+ },
+ "11-Rems-vast.jpg": {
+  "nr": 5,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Identiska kilformade buskar till vänster",
+   "Höger garagevägg saknar ytstruktur",
+   "Kantstenen upphör i en spets vid infarten"
+  ]
+ },
+ "12-Rems-ost.jpg": {
+  "nr": 13,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Gångvägens kanter flyter ut i gräset",
+   "Fönstren har identiska grå fält",
+   "Tegelmönstret upprepas över högra väggen"
+  ]
+ },
+ "13-Lustigs.jpg": {
+  "nr": 12,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Gräskulle blockerar garageporten",
+   "Träden i fjärran blir vita silhuetter",
+   "Lyktans armatur är ett enkelt rätblock"
+  ]
+ },
+ "14-Dubbels.jpg": {
+  "nr": 30,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Alla fönster saknar speglingar och insyn",
+   "Högra häcken har identiska plantor",
+   "Vänstra kantstenen saknar fogar och slitage"
+  ]
+ },
+ "15-Langs.jpg": {
+  "nr": 3,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Stora trianglar i trädkronan",
+   "Överlappande kantsten vid högra hörnet",
+   "Fönstren har samma blågrå yta"
+  ]
+ },
+ "16-Plockerotegatan.jpg": {
+  "nr": 26,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Gångbanan löses upp i gräset",
+   "Lyktans skugga slutar i en svart rektangel",
+   "Trädraden till höger består av återkommande former"
+  ]
+ },
+ "17-Skogsstigen.jpg": {
+  "nr": 24,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Fyrkantiga lövskivor i förgrunden",
+   "Samma trädform upprepas långt bak",
+   "Stigen har suddiga kanter utan enskilda strån"
+  ]
+ },
+ "18-Skalltorpsvagen.jpg": {
+  "nr": 38,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Mittlinjen går i suddigt sicksack",
+   "Stora kantiga blad på trädet till vänster",
+   "Lyktstolparna har likadana svarta block upptill"
+  ]
+ },
+ "19-Hallplatsen.jpg": {
+  "nr": 21,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Vita vägmarkeringar flyter ihop med gräset",
+   "En kort bit kantsten ligger isolerad",
+   "Likadana pelarformade träd återkommer"
+  ]
+ },
+ "20-Plockerotegatan-norr.jpg": {
+  "nr": 14,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Samma konformade träd återkommer",
+   "Gångvägarna har utsmetade kanter",
+   "Kantstenen är en obruten vass list"
+  ]
+ }
+}

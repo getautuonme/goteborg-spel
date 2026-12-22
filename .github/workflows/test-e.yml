@@ -1,0 +1,115 @@
+name: Steg E – fullständigt prov utan publicering
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'qa/steg-e/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.repository == 'getautuonme/goteborg-spel' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Kontrollera källor och jämför med GitHub-hemligheten om den finns
+        env:
+          CESIUM_ION_TOKEN: ${{ secrets.CESIUM_ION_TOKEN }}
+        run: |
+          node scripts/check-source.mjs
+          if [[ -n "$CESIUM_ION_TOKEN" ]]; then
+            echo 'Exakt jämförelse genomförd.'
+          else
+            echo '::warning::Hemligheten saknas. Endast formatkontroll genomförd.'
+          fi
+      - name: Installera verktyg
+        id: deps
+        run: |
+          npm ci --no-audit --no-fund
+          python -m pip install -r requirements.txt
+      - name: Automatiska Python-prov
+        if: ${{ !cancelled() && steps.deps.outcome == 'success' }}
+        run: |
+          python -B tests/credits.py
+          python -B tests/city.py
+      - name: Bygg spelvärlden från källdata
+        id: data
+        if: ${{ !cancelled() && steps.deps.outcome == 'success' }}
+        run: npm run data
+      - name: Granska karta och grundplaceringar
+        if: ${{ !cancelled() && steps.data.outcome == 'success' }}
+        run: python scripts/audit.py
+      - name: Kontrollera loggor och höjdunderlag
+        if: ${{ !cancelled() && steps.data.outcome == 'success' }}
+        run: |
+          python scripts/credits.py
+          python scripts/geo.py --download
+          node -e "console.log('Officiella loggor', Boolean(require('./public/world/credits.json')), 'höjdpunkter', require('./public/world/geo.json').city?.valid ?? 0)"
+      - name: Hela Node-sviten
+        if: ${{ !cancelled() && steps.data.outcome == 'success' }}
+        run: npm test
+      - name: Ordinarie och alternativa kollisioner på samtliga bilgator
+        if: ${{ !cancelled() && steps.data.outcome == 'success' }}
+        run: |
+          python tests/lanes.py
+          node tests/roads.mjs
+          node tests/photo-roads.mjs
+      - name: Typkontroll och produktionsbygge
+        id: build
+        if: ${{ !cancelled() && steps.data.outcome == 'success' }}
+        run: |
+          npm run build
+          mkdir -p dist/draco
+          cp node_modules/three/examples/jsm/libs/draco/gltf/{draco_decoder.js,draco_decoder.wasm,draco_wasm_wrapper.js} dist/draco/
+      - name: Kontrollera storlek, offlineversion och frånvaro av klientkonfiguration
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          node --input-type=module <<'NODE'
+          import {inventory, checkFiles} from './scripts/check-source.mjs'
+          const files = inventory('dist')
+          if (files.some(f => f.endsWith('.map') || f.includes('/scans/') || f.endsWith('ion-runtime.json'))) throw Error('Otillåten byggfil')
+          console.log('Webbplats utan nyckel i byte', checkFiles(files, '', true))
+          NODE
+          python scripts/offline.py
+          test -s results/Backatorp/index.html
+          test ! -e results/Backatorp/ion-runtime.json
+      - name: Starta Chromium och lokal förhandsvisning
+        id: browser
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          npx playwright install --with-deps chromium
+          python -m http.server 4173 --bind 127.0.0.1 --directory dist >"$RUNNER_TEMP/spelserver.log" 2>&1 &
+          curl -fsS --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:4173/ >/dev/null
+      - name: Spelkontroller och tio tidigare vyer
+        if: ${{ !cancelled() && steps.browser.outcome == 'success' }}
+        run: npm run smoke
+      - name: Fyra Steg E-vyer i reservläge utan anrop till ion
+        if: ${{ !cancelled() && steps.browser.outcome == 'success' }}
+        run: node tests/check-views.mjs
+      - name: Tjugo gatuvyer
+        if: ${{ !cancelled() && steps.browser.outcome == 'success' }}
+        run: |
+          node tests/views.mjs
+          test "$(find results/vyer -name '*.jpg' | wc -l)" -eq 20
+      - name: Fem närbilder
+        if: ${{ !cancelled() && steps.browser.outcome == 'success' }}
+        run: |
+          VER=bleks SET=qa/home.json node tests/views.mjs
+          test "$(find results/bleks -name '*.jpg' | wc -l)" -eq 5
+      - name: Kontrollera funktionskrav och identifiera GPU
+        if: ${{ !cancelled() && steps.browser.outcome == 'success' }}
+        run: |
+          cat results/renderer.json
+          node tests/release-e.mjs

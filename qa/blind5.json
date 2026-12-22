@@ -1,0 +1,402 @@
+[
+ {
+  "nr": 1,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Framhjulen svävar över gatan.",
+   "Bilen har kantiga hjulhus och stela reflexer.",
+   "Gräset bildar platta gröna fält."
+  ]
+ },
+ {
+  "nr": 2,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Löst grus ligger spritt över körbanan.",
+   "Fönstren står öppna i olika vinklar.",
+   "Staketets ribbor kastar tunna skuggor."
+  ]
+ },
+ {
+  "nr": 3,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Takpannorna fångar solen var för sig.",
+   "Rankorna hänger ojämnt över fasaden.",
+   "Häcken har bruna partier."
+  ]
+ },
+ {
+  "nr": 4,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Grenarnas skugga faller mjukt på gaveln.",
+   "Häcken växer genom det nötta staketet.",
+   "Cykeln står halvt dold i grönskan."
+  ]
+ },
+ {
+  "nr": 5,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Takpannorna har mörka fläckar.",
+   "Gruset tunnas ut i gräset.",
+   "Olika krukor och möbler står vid dörrarna."
+  ]
+ },
+ {
+  "nr": 6,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Fönstren är likadant mörka och matta.",
+   "Kantstenen är obruten och knivskarp.",
+   "Häckens grenar upprepas i samma vinkel."
+  ]
+ },
+ {
+  "nr": 7,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Gräset ser ut som en slät matta.",
+   "Gångvägens kant har ett suddigt grått band.",
+   "Fönstren saknar skiftningar i glaset."
+  ]
+ },
+ {
+  "nr": 8,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Gräsytorna är nästan enfärgade.",
+   "Träden har samma avsmalnande krona.",
+   "Kantstenen bildar kantiga brytningar i kurvan."
+  ]
+ },
+ {
+  "nr": 9,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Trädkronorna består av upprepade bladklumpar.",
+   "Gräskullen går upp över garageväggen.",
+   "Kantstenen har tydliga trappsteg till vänster."
+  ]
+ },
+ {
+  "nr": 10,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Brevlådans stolpe är rostig.",
+   "Ogräs sticker upp ur gruset.",
+   "Buskgrenarna växer genom staketet."
+  ]
+ },
+ {
+  "nr": 11,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Stigen har en sågtandad kontur.",
+   "Träden i mitten har kopierade lövmönster.",
+   "Stammarna går rakt ner i gräset utan rotansats."
+  ]
+ },
+ {
+  "nr": 12,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Ådring syns i den svarta träpanelen.",
+   "Växter hänger ojämnt över balkonglådorna.",
+   "Löst grus ligger längs betongkanterna."
+  ]
+ },
+ {
+  "nr": 13,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Garagets grå gavel saknar ytstruktur.",
+   "Markfläcken runt garaget har kantiga hack.",
+   "Tegelhuset har kolsvarta fönsterrutor."
+  ]
+ },
+ {
+  "nr": 14,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "De mörka träden har identiska toppar.",
+   "Bruna fält flyter ut längs gångbanan.",
+   "Kantstenen bildar ett helt jämnt ljust band."
+  ]
+ },
+ {
+  "nr": 15,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Putsen har spruckit högt på gaveln.",
+   "Grenarna speglas i bilarnas vindrutor.",
+   "Lagningar syns i asfalten vid korsningen."
+  ]
+ },
+ {
+  "nr": 16,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Gräset har torra gula stråk.",
+   "Takkupornas skuggor följer pannornas vågor.",
+   "Buskarnas yttersta kvistar fångar solljuset."
+  ]
+ },
+ {
+  "nr": 17,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Klätterväxten följer takets vinklar.",
+   "En tunn antenn syns mot himlen.",
+   "Häcken har små luckor mellan grenarna."
+  ]
+ },
+ {
+  "nr": 18,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Ljus silar genom bladen i motljus.",
+   "Grindens nät kastar skugga över gruset.",
+   "Klätterväxter slingrar sig runt pergolans stolpar."
+  ]
+ },
+ {
+  "nr": 19,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Lav fläckar trädstammarna.",
+   "Fönstren speglar olika delar av träden.",
+   "Gräs växer mellan trottoarplattorna."
+  ]
+ },
+ {
+  "nr": 20,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Garageväggarna är jämngrå lådor.",
+   "Gräset flyter ut i asfalten till vänster.",
+   "De mörka fönsterrutorna saknar speglingar."
+  ]
+ },
+ {
+  "nr": 21,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Buskstammarna till höger upprepas med jämna avstånd.",
+   "Den grå väggen har nästan ingen struktur.",
+   "Lamppostens fot går ner i kantstenen."
+  ]
+ },
+ {
+  "nr": 22,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Trädkronornas ljusfläckar bryts över vägbanan.",
+   "Vägmarkeringarna är delvis nötta.",
+   "En fågel står vid skyltstolpen."
+  ]
+ },
+ {
+  "nr": 23,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Buskens grenar skymmer delar av bilen.",
+   "Gula blommor lyser mot teglet.",
+   "Småsten ligger längs vägkanten."
+  ]
+ },
+ {
+  "nr": 24,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Häckarna har kala fläckar och utstickande skott.",
+   "En parabol sitter på det högra fönsterräcket.",
+   "Betongblocket har en grov och nött yta."
+  ]
+ },
+ {
+  "nr": 25,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Två kantstenar korsar varandra till höger.",
+   "Bladen på närmaste trädet ser ut som platta skivor.",
+   "Sandplanen tonar suddigt ut i gräset."
+  ]
+ },
+ {
+  "nr": 26,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Gräset går ända fram till garageportarna.",
+   "Fönsterraderna upprepar samma grå reflex.",
+   "Husskuggan ligger som en mörk fyrkant på den släta gräsmattan."
+  ]
+ },
+ {
+  "nr": 27,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Gulputsen har ojämna fuktränder.",
+   "Barken är fläckig och skrovlig.",
+   "Möbler och krukor skiftar mellan entréerna."
+  ]
+ },
+ {
+  "nr": 28,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Häcken till vänster växer direkt ur kantstenen.",
+   "Samma knippe grenar återkommer längs häcken.",
+   "Fönstren på höjden ser påmålade ut."
+  ]
+ },
+ {
+  "nr": 29,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Träden till höger har identiska lager av grenar.",
+   "Stigen till vänster är ett platt brunt band.",
+   "Kantstenen till höger slutar abrupt i asfalten."
+  ]
+ },
+ {
+  "nr": 30,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Kantstenen till vänster har en tydlig skarv med förskjutning.",
+   "Buskarna framför garaget upprepar samma grenverk.",
+   "Grässlänten saknar strån och småskuggor."
+  ]
+ },
+ {
+  "nr": 31,
+  "typ": "spel",
+  "betyg": 4,
+  "skäl": [
+   "Samma buskform återkommer på båda sidor om gången.",
+   "Fönstrens reflexer är utsmetade.",
+   "Asfaltsprickan ser ut som ett ritat svart streck."
+  ]
+ },
+ {
+  "nr": 32,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Skolans fönster är enhetligt mörka.",
+   "Gräsmattan går ända fram till dörrsteget.",
+   "Husskuggan har ett onaturligt kantigt hack."
+  ]
+ },
+ {
+  "nr": 33,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Mittlinjens streck är suddiga med vågiga kanter.",
+   "Träden består av staplade bladklumpar.",
+   "De bruna blocken till vänster saknar ytstruktur."
+  ]
+ },
+ {
+  "nr": 34,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Husraden speglas i den röda billacken.",
+   "Ogräs sticker upp intill sopkärlen.",
+   "Kantstenarnas fogar är olika breda."
+  ]
+ },
+ {
+  "nr": 35,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Ett ljust band skär genom horisonten bakom taken.",
+   "Den röda väggen är helt slät.",
+   "Häcken till höger växer ut i körbanan."
+  ]
+ },
+ {
+  "nr": 36,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Träden till höger har spegelsymmetriska bladverk.",
+   "Fönstren kastar identiska fyrkantiga skuggor.",
+   "Marken till vänster tonar suddigt från beige till grönt."
+  ]
+ },
+ {
+  "nr": 37,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Persienner syns bakom trädens speglingar.",
+   "Stockrosorna kastar små skuggor på putsen.",
+   "En kabel löper ojämnt längs väggen."
+  ]
+ },
+ {
+  "nr": 38,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Bladen närmast kameran ligger i oskärpa.",
+   "Gräsmattan har skiftande klippstråk.",
+   "Fönstren speglar olika trädgrenar."
+  ]
+ },
+ {
+  "nr": 39,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Grenar sticker upp ur häcken.",
+   "Kantstenarna har slitna hörn och mörka fogar.",
+   "Staketets brädor har ojämna glipor."
+  ]
+ },
+ {
+  "nr": 40,
+  "typ": "foto",
+  "betyg": 10,
+  "skäl": [
+   "Trädskuggorna följer burspråkets sidor.",
+   "Takpannorna skiftar i brunt och rött.",
+   "Ogräs växer upp vid staketet."
+  ]
+ }
+]

@@ -1,0 +1,67 @@
+building 1184 inside, 1184 including fringe
+40 samples, max deviation 0.0
+highway 808 inside, 808 including fringe
+40 samples, max deviation 0.0
+Drivable surface excludes polygons at ground level. Trimmed m2 742.5
+No mapped road centre runs through a solid wall. No tree stem on a road.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> node --test tests/*.test.mjs
+
+✔ Husregistret bär alla originalpolygoner, källa och säkerhet (267.85428ms)
+✔ Blender GLB och KTX2 i rätt format och upplösning (508.258696ms)
+✔ Fem detaljvyer och tjugo fasta vyer på 1,63 meter (0.667791ms)
+✔ Alla sexton terrängrutor har vägkanter och skogen har blad- och barrprofiler (21.061256ms)
+✔ Takpannor ligger på varje verkligt takfall och högst 36 mm över ytan (603.333457ms)
+using deprecated parameters for the initialization function; pass a single object instead
+Bot 747 747 [ 18.068552017211914, -9.142030715942383 ] undefined 2525 m
+✔ Rapier testbil via Grås, Plockerotegatan, skolans tillfart, Skälltorpsvägen och hem (2155.117701ms)
+using deprecated parameters for the initialization function; pass a single object instead
+Största positiva glapp under husvägg 0.07028871509803025
+✔ Start, mark, garage, infart och första E (105.979303ms)
+✔ Önskade platser, gatunamn och kartfiler (1.340627ms)
+✔ Mjuk kant (19.999562ms)
+✔ Markkontakt under väggar och träd, även kring genomgångar (174.6943ms)
+✔ Ett garage, husets nordvägg och häcken stoppar spelaren (35.456104ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3137.079689
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> build
+> tsc --noEmit && vite build --base=./
+
+vite v7.2.2 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           1.95 kB │ gzip:     1.04 kB
+dist/assets/index-Fsx0XUJb.css            3.01 kB │ gzip:     1.26 kB
+dist/assets/spark.module-RFiU8VU4.js  2,672.62 kB │ gzip:   938.63 kB
+dist/assets/index-DU64Rxvz.js         2,914.87 kB │ gzip: 1,025.06 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 5.67s
+ready 10762.900000002235
+{ ms: 10762.900000002235, fps: 0.20119167375996286, errors: [] }
+01-Starthuset
+02-Infarten
+03-Slingan
+04-Batsman-Gras
+05-Plockerotegatan
+06-Backatorpsskolan
+07-Radhus
+08-Skogsstig
+09-Skalltorpsvagen
+10-Backatorp
+Errors []

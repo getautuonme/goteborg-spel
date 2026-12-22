@@ -1,0 +1,402 @@
+[
+ {
+  "nr": 1,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Gångvägens kant byter riktning i tydliga vinklar.",
+   "Gräset liknar filt utan synliga strån.",
+   "Fönstren på gaveln saknar speglingar."
+  ]
+ },
+ {
+  "nr": 2,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Himlen är utfrätt mellan träden.",
+   "Skyltarna till vänster är avskurna.",
+   "Bilarna längst bort har grötiga konturer."
+  ]
+ },
+ {
+  "nr": 3,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Trädens löv har hårt uppskärpta kanter.",
+   "Högdagrarna på den vita stolpen tappar struktur.",
+   "Dörren längst till höger är snävt beskuren."
+  ]
+ },
+ {
+  "nr": 4,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Lövverket till vänster består av stora kantiga skivor.",
+   "Mittlinjen är utsmetad på nära håll.",
+   "Vägen slutar tvärt i ett tomt grått fält."
+  ]
+ },
+ {
+  "nr": 5,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Högra trädkronan har ett spegelsymmetriskt bladmönster.",
+   "Fönstren på det röda huset har identiska mörka rutor.",
+   "Kantstenen är en obruten remsa utan fogar."
+  ]
+ },
+ {
+  "nr": 6,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Häcken till höger upprepar samma stamgrupp.",
+   "Högra husets grå vägg saknar ytstruktur.",
+   "Stolpens skugga blir ett knivskarpt streck över vägen."
+  ]
+ },
+ {
+  "nr": 7,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Kantstenen till vänster har synliga skarvfel.",
+   "Häckarna bildar täta rätblock.",
+   "Trädet vid krönet är onaturligt pelarformat."
+  ]
+ },
+ {
+  "nr": 8,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "De ljusa himmelsfläckarna saknar teckning.",
+   "Löven närmast till höger har hårda kontrastkanter.",
+   "De svarta säckarna vid uteplatsen flyter ihop i skuggan."
+  ]
+ },
+ {
+  "nr": 9,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Himlen till vänster är nästan helt vit.",
+   "Lampstolpen i vänsterkanten har en lila färgfrans.",
+   "Den stora mörka gaveln tar upp nästan halva utsnittet."
+  ]
+ },
+ {
+  "nr": 10,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Kantstenen till höger sticker ut i vägbanan i två spetsar.",
+   "Trädet i förgrunden har löv på platta skivor.",
+   "Sandytan flyter ihop med gräsmattan."
+  ]
+ },
+ {
+  "nr": 11,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Ljusa partier på himlen är urblekta.",
+   "Fasaden under överhänget är väl mörk.",
+   "Betongblocket i förgrunden drar blicken från husen."
+  ]
+ },
+ {
+  "nr": 12,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Cyklarna i vänsterskuggan försvinner i svart.",
+   "Himlen är lätt grynig.",
+   "Huset vid högerkanten är hårt beskuret."
+  ]
+ },
+ {
+  "nr": 13,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Himlen ovanför pergolan är utfrätt.",
+   "Löven längst till höger förlorar detaljer i skuggan.",
+   "Motljuset ger en blek slöja över grinden."
+  ]
+ },
+ {
+  "nr": 14,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Horisonten består av bleka turkosa trädsiluetter.",
+   "Gräskullen skär in i garagets långvägg.",
+   "Träden till vänster har identiska kantiga lövklasar."
+  ]
+ },
+ {
+  "nr": 15,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Solfälten på de gula gavlarna är blekta.",
+   "Växtligheten vid grinden försvinner i svart.",
+   "En avskuren bil stör nedre högra hörnet."
+  ]
+ },
+ {
+  "nr": 16,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Det vita parasollet har nästan ingen teckning.",
+   "Den vänstra takkupan är avskuren.",
+   "Skuggan i den välvda entrén döljer dörrens överdel."
+  ]
+ },
+ {
+  "nr": 17,
+  "typ": "spel",
+  "betyg": 4,
+  "skäl": [
+   "Rutorna ser jämnt dimmiga ut bakom karmarna.",
+   "Sprickan i asfalten liknar en tunn ritad sicksacklinje.",
+   "Häcken upprepar samma knippe bruna stammar."
+  ]
+ },
+ {
+  "nr": 18,
+  "typ": "foto",
+  "betyg": 8,
+  "skäl": [
+   "Närmsta bilen är avskuren till vänster.",
+   "De vita fälten under fönstren är utfrätta.",
+   "Det bortre husets skuggsida tappar paneldetaljer."
+  ]
+ },
+ {
+  "nr": 19,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Bilarnas nummerplåtar är utsmetade.",
+   "Fasaderna i direkt sol tappar träets struktur.",
+   "Skuggan under den röda bilen är nästan helt svart."
+  ]
+ },
+ {
+  "nr": 20,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Ljusa molnpartier i övre högra hörnet är utfrätta.",
+   "Grenarna mot himlen har en kraftig skärpekontur.",
+   "Gatunamnsskyltarna är svåra att urskilja."
+  ]
+ },
+ {
+  "nr": 21,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Häcken till vänster tycks växa ur kantstenen.",
+   "Fönstren längs backen är nästan svarta utan reflexer.",
+   "Det ljusa huset på krönet har tunna, helt raka takkanter."
+  ]
+ },
+ {
+  "nr": 22,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Himlen har synligt färgbrus.",
+   "De skuggade träden framför huset tappar bladteckning.",
+   "Takpannorna får ett flimrigt mönster på avstånd."
+  ]
+ },
+ {
+  "nr": 23,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Skolskylten skymmer stora delar av fönsterraden.",
+   "Trappsteget mynnar direkt i en jämn gräsmatta utan gångslitage.",
+   "Högra husets fönster är ogenomskinligt blåsvarta."
+  ]
+ },
+ {
+  "nr": 24,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Fönstren närmast till vänster bländar i solen.",
+   "Busken döljer mitten av den mörka bilen.",
+   "Det bortre tegelhuset tappar detaljer i djup skugga."
+  ]
+ },
+ {
+  "nr": 25,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Den grå gaveln är en stor yta utan materialdetaljer.",
+   "Marken kring huset har en kantig brun fläck med tvära hörn.",
+   "Det röda husets fönster är svarta rektanglar utan speglingar."
+  ]
+ },
+ {
+  "nr": 26,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Garageportarna öppnas mot gräs utan hjulspår.",
+   "Trädet i mitten har glesa platta grenvåningar.",
+   "Fönsterraden i tegelhuset upprepar samma mörka glas."
+  ]
+ },
+ {
+  "nr": 27,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Vänsterdelen av fasaden försvinner i djup skugga.",
+   "Skylten mitt i bilden skymmer ett fönster.",
+   "Takpannornas kanter flimrar på avstånd."
+  ]
+ },
+ {
+  "nr": 28,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Häcken till höger bildar ett jämnt block.",
+   "Alla rutor har samma mörka blåton.",
+   "Sockeln till vänster möter gräset utan kontaktskugga."
+  ]
+ },
+ {
+  "nr": 29,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Mörka träd på båda sidor har samma konformade siluett.",
+   "Skuggorna på vägen är nästan svarta med tvära kanter.",
+   "Gräsremsorna saknar strån och ogräs längs kantstenen."
+  ]
+ },
+ {
+  "nr": 30,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Skylten i övre högra hörnet är avskuren.",
+   "Oskarpa närblad täcker övre vänstra hörnet.",
+   "Gräset har en väl mättad gulgrön ton."
+  ]
+ },
+ {
+  "nr": 31,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Kantstenen till höger slutar mitt på en raksträcka.",
+   "Trädet framför det röda huset har staplade bladvåningar.",
+   "Husen i bakgrunden saknar tydlig kontakt med gräset."
+  ]
+ },
+ {
+  "nr": 32,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Ett vitt band syns mellan himlen och hustaken.",
+   "Häcken till höger sticker ut i vägbanan.",
+   "Den mörkröda väggen saknar synlig ytstruktur."
+  ]
+ },
+ {
+  "nr": 33,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Blå himmel har synligt brus.",
+   "Den ljusa takkupan till höger tappar fönsterdetaljer.",
+   "Häcken skymmer nästan alla fönster på den stora gaveln."
+  ]
+ },
+ {
+  "nr": 34,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Stigen är en spikrak brun remsa med parallella kanter.",
+   "Bladklasar tycks sväva fritt vid högra trädet.",
+   "Flera trädkronor visar samma spegelvända bladmönster."
+  ]
+ },
+ {
+  "nr": 35,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Gräset övergår i en suddig brun rand längs gångbanan.",
+   "Högra trädraden består av kopior av två trädformer.",
+   "Kantstenen i korsningen har tvära vinklar utan avrundning."
+  ]
+ },
+ {
+  "nr": 36,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Entrén bakom grinden försvinner i mörker.",
+   "Övre delen av närmaste takkupan är avklippt.",
+   "Den vita bilen till höger skymmer vägmarkeringen."
+  ]
+ },
+ {
+  "nr": 37,
+  "typ": "foto",
+  "betyg": 9,
+  "skäl": [
+   "Cykeln kapas vid sadeln och styret.",
+   "Häckens skuggsida saknar nästan helt bladteckning.",
+   "De vita fönsterkarmarna är delvis överexponerade."
+  ]
+ },
+ {
+  "nr": 38,
+  "typ": "spel",
+  "betyg": 3,
+  "skäl": [
+   "Bilens framhjul ser ut att sväva över en fristående skugga.",
+   "Bilens taklinje och hjulhus har kantiga brytningar.",
+   "Grässtråna bildar raka avgränsade rader på vänster sida."
+  ]
+ },
+ {
+  "nr": 39,
+  "typ": "spel",
+  "betyg": 2,
+  "skäl": [
+   "Asfalten tonar ut i en suddig gräskant till vänster.",
+   "Garaget till höger har en slät grå vägg utan materialdetaljer.",
+   "Tegelhusets fönster upprepar samma svarta rutor."
+  ]
+ },
+ {
+  "nr": 40,
+  "typ": "foto",
+  "betyg": 8,
+  "skäl": [
+   "Den ljusa panelen vid entréerna tappar detaljer.",
+   "Bilden är mjuk kring gungbrädans handtag och däck.",
+   "Postlådan längst fram är avskuren vid stolpen."
+  ]
+ }
+]

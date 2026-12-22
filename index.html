@@ -1,0 +1,19 @@
+<!doctype html><html lang="sv"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Backatorp • Göteborg</title><link rel="icon" href="data:,"></head>
+<body><main id="stage"></main>
+<section id="load"><div><small>GÖTEBORG &nbsp; / &nbsp; 01</small><h1>Backatorp<span>.</span></h1><p id="status">Läser in kvarteren…</p><progress></progress></div></section>
+<header><b class="brand">B<span>⁄</span></b><div><small>BACKATORP</small><strong id="street">Båtsman Bleks gata</strong></div></header>
+<div id="reason" role="status"></div><aside><span id="fps"></span><button id="pause"><kbd>Esc</kbd> Paus</button></aside>
+<div id="nav"><div id="compass" aria-label="Kompass"></div><canvas width="440" height="440" id="map"></canvas><div id="north">N</div><div id="km"><b id="speed">0</b> km/h</div></div>
+<div id="tip"></div><div id="controls"></div>
+<div id="credits" aria-label="Källor för 3D">
+<img id="logo-google" alt="Google Maps"><span id="sources" translate="no"></span>
+<a href="https://cesium.com/" rel="noopener noreferrer" target="_blank"><img id="logo-ion" alt="Cesium ion"></a><span id="provider" translate="no"></span>
+</div>
+<footer><a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap contributors</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank">Höjddata © Mapzen / AWS Terrain Tiles</a></footer>
+<dialog id="menu"><small>GÖTEBORG &nbsp; / &nbsp; BACKATORP</small><h2>Paus</h2>
+<p><kbd>WASD</kbd> Gå eller kör <br><kbd>Shift</kbd> Spring &nbsp; <kbd>Mus</kbd> Håll och dra för att se dig om<br><kbd>Mellanslag</kbd> Hoppa eller handbromsa<br><kbd>E</kbd> Gå in eller ur bilen <br><kbd>C</kbd> Kamera &nbsp; <kbd>R</kbd> Tillbaka till vägen<br><kbd>M</kbd> <span id="mapLabel">Karta</span> &nbsp; <kbd>Esc</kbd> Fortsätt</p>
+<div id="terms">Privat, icke-kommersiellt spel. Spelpositionen sparas lokalt. Ingen platsinformation hämtas från enheten. Vid 3D-visning skickas IP-adress och kartanrop till Cesium och Google. <a href="https://maps.google.com/help/terms_maps.html" rel="noreferrer" target="_blank">Google Maps-villkor</a> · <a href="https://policies.google.com/privacy" rel="noreferrer" target="_blank">Integritet</a>. Gator och hinder © OpenStreetMap-bidragsgivare. <span id="groundSource"></span></div>
+<label>Grafik <select id="quality"><option>Låg</option><option selected>Mellan</option><option>Hög</option></select></label>
+<label>Motor- och däckljud <input id="audio" type="checkbox" checked></label>
+<button id="resume">Fortsätt</button><button id="home">Tillbaka till start</button>
+</dialog><script type="module" src="/src/main.ts"></script></body></html>

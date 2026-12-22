@@ -1,0 +1,7793 @@
+[
+ {
+  "id": 32820356,
+  "name": "Gläntevägen",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.352380095723213,
+  "metres": 620.7,
+  "length": 623.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -65.8875732421875,
+   529.47412109375
+  ]
+ },
+ {
+  "id": 32820357,
+  "name": "Långhagsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.304737500485971,
+  "metres": 211.2,
+  "length": 213.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -384.7467346191406,
+   433.28717041015625
+  ]
+ },
+ {
+  "id": 32820358,
+  "name": "Plockerotegatan",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3645349066576244,
+  "metres": 1624.3,
+  "length": 1626.9,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   500.25,
+   -640.400634765625
+  ]
+ },
+ {
+  "id": 38080142,
+  "name": "Åketorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3029940672596045,
+  "metres": 277.5,
+  "length": 279.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -697.0429077148438,
+   373.0689392089844
+  ]
+ },
+ {
+  "id": 38080143,
+  "name": "Åketorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3112218647270484,
+  "metres": 106.2,
+  "length": 108.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -715.2389526367188,
+   299.91912841796875
+  ]
+ },
+ {
+  "id": 38080144,
+  "name": "Åketorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.367398902969438,
+  "metres": 89.7,
+  "length": 92.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -621.2409057617188,
+   265.68896484375
+  ]
+ },
+ {
+  "id": 38080146,
+  "name": "Åketorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3387013726408203,
+  "metres": 591.6,
+  "length": 594.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -289.4234619140625,
+   81.98507690429688
+  ]
+ },
+ {
+  "id": 38080174,
+  "name": "Hagatorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3071385330636227,
+  "metres": 103.2,
+  "length": 105.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -439.7487487792969,
+   149.98951721191406
+  ]
+ },
+ {
+  "id": 38080328,
+  "name": "Hedatorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.351255610969804,
+  "metres": 187.6,
+  "length": 190,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -405.2929382324219,
+   89.20782470703125
+  ]
+ },
+ {
+  "id": 38080471,
+  "name": "Majtorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.355716561052097,
+  "metres": 291.8,
+  "length": 294.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -683.2047729492188,
+   229.3499755859375
+  ]
+ },
+ {
+  "id": 38080472,
+  "name": "Majtorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3603622107091398,
+  "metres": 80.3,
+  "length": 82.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -664.257568359375,
+   113.39591979980469
+  ]
+ },
+ {
+  "id": 38080474,
+  "name": "Majtorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3691935828805395,
+  "metres": 121.1,
+  "length": 123.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -612.0732421875,
+   63.284629821777344
+  ]
+ },
+ {
+  "id": 38080475,
+  "name": "Majtorpsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3554245778979173,
+  "metres": 38,
+  "length": 40.4,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -565.555419921875,
+   268.2610778808594
+  ]
+ },
+ {
+  "id": 38080505,
+  "name": "Söderhagsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3628760837660363,
+  "metres": 139.8,
+  "length": 142.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -223.2405242919922,
+   169.1929931640625
+  ]
+ },
+ {
+  "id": 38080539,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.324317493745161,
+  "metres": 64.6,
+  "length": 66.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -459.5274963378906,
+   245.5941925048828
+  ]
+ },
+ {
+  "id": 38080552,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3195782706877903,
+  "metres": 31.8,
+  "length": 34.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -443.51220703125,
+   238.1582794189453
+  ]
+ },
+ {
+  "id": 38080770,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3074656386333374,
+  "metres": 69.6,
+  "length": 71.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -460.8916015625,
+   232.61444091796875
+  ]
+ },
+ {
+  "id": 38080771,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 1,
+  "endpoint": 2.323221700902064,
+  "metres": 105.2,
+  "length": 105,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -557.7088012695312,
+   201.1328582763672
+  ]
+ },
+ {
+  "id": 38080772,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3467386397057943,
+  "metres": 58.1,
+  "length": 60.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -564.303955078125,
+   136.5970916748047
+  ]
+ },
+ {
+  "id": 38080773,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.344398799895826,
+  "metres": 142.1,
+  "length": 144.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -460.0545654296875,
+   229.629150390625
+  ]
+ },
+ {
+  "id": 38080774,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3131501234739837,
+  "metres": 41,
+  "length": 43.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -532.1567993164062,
+   186.01760864257812
+  ]
+ },
+ {
+  "id": 38080775,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.343021988926673,
+  "metres": 40.1,
+  "length": 42.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -518.791748046875,
+   207.4300079345703
+  ]
+ },
+ {
+  "id": 38080776,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3615506372870665,
+  "metres": 39.9,
+  "length": 42.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -473.9002380371094,
+   209.61318969726562
+  ]
+ },
+ {
+  "id": 38080876,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.340674604918739,
+  "metres": 53,
+  "length": 55.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -487.5113525390625,
+   175.5120849609375
+  ]
+ },
+ {
+  "id": 38080877,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3114763780044623,
+  "metres": 47.4,
+  "length": 49.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -474.2366943359375,
+   199.40402221679688
+  ]
+ },
+ {
+  "id": 38080878,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.353872229443579,
+  "metres": 42.4,
+  "length": 44.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -460.2974548339844,
+   223.0992431640625
+  ]
+ },
+ {
+  "id": 38081185,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.350553974959388,
+  "metres": 10.1,
+  "length": 12.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -491.21875,
+   261.0273742675781
+  ]
+ },
+ {
+  "id": 48859016,
+  "name": "Bokskogsbacken",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3409017081140786,
+  "metres": 131,
+  "length": 133.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -779.5103149414062,
+   432.4277648925781
+  ]
+ },
+ {
+  "id": 88682150,
+  "name": "Skälltorpsvägen",
+  "kind": "tertiary",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3325621814388042,
+  "metres": 785.7,
+  "length": 788.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   153.78749084472656,
+   265.38372802734375
+  ]
+ },
+ {
+  "id": 108236419,
+  "name": "Skogsbrynet",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.35160142643506,
+  "metres": 288.1,
+  "length": 290.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -452.43865966796875,
+   557.6282958984375
+  ]
+ },
+ {
+  "id": 108236426,
+  "name": "Björkdungen",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3170264008626527,
+  "metres": 8.6,
+  "length": 10.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -472.9944152832031,
+   550.4705200195312
+  ]
+ },
+ {
+  "id": 108236429,
+  "name": "Bokskogsbacken",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3528342123810346,
+  "metres": 90.4,
+  "length": 92.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -779.9254760742188,
+   533.2821655273438
+  ]
+ },
+ {
+  "id": 108236444,
+  "name": "Skogsbrynet",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3499126411442917,
+  "metres": 53,
+  "length": 55.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -500.8597412109375,
+   536.702880859375
+  ]
+ },
+ {
+  "id": 108236448,
+  "name": "Ekdungen",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.355660741051393,
+  "metres": 53.3,
+  "length": 55.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -600.262939453125,
+   492.9107360839844
+  ]
+ },
+ {
+  "id": 108236461,
+  "name": "Lövdungen",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3693475363813956,
+  "metres": 51.6,
+  "length": 54.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -424.93701171875,
+   556.9107055664062
+  ]
+ },
+ {
+  "id": 134646056,
+  "name": "Båtsman Rems Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.317739459781237,
+  "metres": 207.6,
+  "length": 210.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -252.482666015625,
+   -216.5670928955078
+  ]
+ },
+ {
+  "id": 134646058,
+  "name": "Båtsman Rems Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3290270519478002,
+  "metres": 71.2,
+  "length": 73.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -198.07603454589844,
+   -156.37924194335938
+  ]
+ },
+ {
+  "id": 134646061,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.313543171869607,
+  "metres": 168.5,
+  "length": 171.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -361.15032958984375,
+   -340.5986328125
+  ]
+ },
+ {
+  "id": 134646063,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.306688270787178,
+  "metres": 12.7,
+  "length": 15.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -389.92987060546875,
+   -234.8925018310547
+  ]
+ },
+ {
+  "id": 288039050,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.34530639240467,
+  "metres": 239.3,
+  "length": 241.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -373.9797058105469,
+   -180.19754028320312
+  ]
+ },
+ {
+  "id": 351880941,
+  "name": "Plockerotegatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.323547725582104,
+  "metres": 33.8,
+  "length": 36.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -136.66966247558594,
+   -34.03690719604492
+  ]
+ },
+ {
+  "id": 351880943,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3508118772950395,
+  "metres": 40.9,
+  "length": 43.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -108.19181823730469,
+   -105.79695129394531
+  ]
+ },
+ {
+  "id": 351880944,
+  "name": "Plockerotegatan",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3197069546820823,
+  "metres": 85.7,
+  "length": 88.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -65.0257568359375,
+   -178.22177124023438
+  ]
+ },
+ {
+  "id": 352032324,
+  "name": "Långhagsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3334638944176085,
+  "metres": 48.8,
+  "length": 51.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -447.8553161621094,
+   492.6624755859375
+  ]
+ },
+ {
+  "id": 436153538,
+  "name": "Åketorpsgatan",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3293248945862466,
+  "metres": 15.3,
+  "length": 17.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -123.35928344726562,
+   107.04610443115234
+  ]
+ },
+ {
+  "id": 436153541,
+  "name": "Plockerotegatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3471943032706446,
+  "metres": 22.4,
+  "length": 24.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -174.34739685058594,
+   -163.3696746826172
+  ]
+ },
+ {
+  "id": 436153543,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3628374123998945,
+  "metres": 16.3,
+  "length": 18.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -198.24903869628906,
+   -129.90501403808594
+  ]
+ },
+ {
+  "id": 436153544,
+  "name": "Båtsman Rems Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.363572076853335,
+  "metres": 74.7,
+  "length": 77.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -220.07911682128906,
+   -163.83041381835938
+  ]
+ },
+ {
+  "id": 754809346,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.359418784759765,
+  "metres": 12.9,
+  "length": 15.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -368.1190185546875,
+   111.06654357910156
+  ]
+ },
+ {
+  "id": 754809347,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.366110211028351,
+  "metres": 22,
+  "length": 24.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -386.6440734863281,
+   81.31112670898438
+  ]
+ },
+ {
+  "id": 754809348,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.344604667430876,
+  "metres": 18.1,
+  "length": 20.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -357.72650146484375,
+   89.02157592773438
+  ]
+ },
+ {
+  "id": 827859284,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.318920187716442,
+  "metres": 29.5,
+  "length": 31.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -411.4490966796875,
+   -225.15869140625
+  ]
+ },
+ {
+  "id": 957815967,
+  "name": "Skälltorpsvägen",
+  "kind": "tertiary",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.367947140529941,
+  "metres": 175.9,
+  "length": 178.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -608.7137451171875,
+   377.6408386230469
+  ]
+ },
+ {
+  "id": 998564741,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.315433218174805,
+  "metres": 207.7,
+  "length": 210.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -480.7787780761719,
+   -321.4641418457031
+  ]
+ },
+ {
+  "id": 1019677019,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3622825168549846,
+  "metres": 7.6,
+  "length": 10,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -586.5753784179688,
+   99.32328033447266
+  ]
+ },
+ {
+  "id": 1019677020,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.310595900995293,
+  "metres": 15.6,
+  "length": 17.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -604.1397094726562,
+   76.65125274658203
+  ]
+ },
+ {
+  "id": 1019677021,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3656794623120856,
+  "metres": 10.8,
+  "length": 13.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -588.5479125976562,
+   76.95976257324219
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677022,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3489926581925404,
+  "metres": 9.1,
+  "length": 11.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -571.135009765625,
+   187.87850952148438
+  ]
+ },
+ {
+  "id": 1019677023,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.331940426839523,
+  "metres": 11.8,
+  "length": 14.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -551.82421875,
+   220.6349334716797
+  ]
+ },
+ {
+  "id": 1019677024,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3372775624448177,
+  "metres": 10.3,
+  "length": 12.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -547.6218872070312,
+   227.9216766357422
+  ]
+ },
+ {
+  "id": 1019677025,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.312699401761022,
+  "metres": 8.4,
+  "length": 10.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -518.2429809570312,
+   277.69976806640625
+  ]
+ },
+ {
+  "id": 1019677026,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3266763261372336,
+  "metres": 9.6,
+  "length": 11.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -521.5552368164062,
+   271.6297607421875
+  ]
+ },
+ {
+  "id": 1019677027,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.307780744523741,
+  "metres": 15.9,
+  "length": 18.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -672.2587280273438,
+   323.4676208496094
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677028,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3221912895538903,
+  "metres": 43.1,
+  "length": 45.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -602.8611450195312,
+   342.2601623535156
+  ]
+ },
+ {
+  "id": 1019677029,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3411285159317416,
+  "metres": 6.5,
+  "length": 8.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -624.2847290039062,
+   279.7828063964844
+  ]
+ },
+ {
+  "id": 1019677030,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.361517696960868,
+  "metres": 36.6,
+  "length": 39.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -569.2667846679688,
+   112.79374694824219
+  ]
+ },
+ {
+  "id": 1019677031,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.322781907191499,
+  "metres": 8.5,
+  "length": 10.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -612.4425659179688,
+   60.6010627746582
+  ]
+ },
+ {
+  "id": 1019677032,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3295145882229984,
+  "metres": 14.8,
+  "length": 17.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -608.9590454101562,
+   49.85184097290039
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677033,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.325136283268264,
+  "metres": 33,
+  "length": 35.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -583.7257690429688,
+   102.93760681152344
+  ]
+ },
+ {
+  "id": 1019677034,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3248680558096133,
+  "metres": 6.6,
+  "length": 8.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -293.1366271972656,
+   85.10411071777344
+  ]
+ },
+ {
+  "id": 1019677035,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3565022231883974,
+  "metres": 11,
+  "length": 13.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -434.0923156738281,
+   160.94154357910156
+  ]
+ },
+ {
+  "id": 1019677036,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3561186250404007,
+  "metres": 4.6,
+  "length": 7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -422.0735168457031,
+   197.82675170898438
+  ]
+ },
+ {
+  "id": 1019677037,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.346667072441197,
+  "metres": 8.8,
+  "length": 11.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -359.7446594238281,
+   103.73377227783203
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677038,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3300551188319716,
+  "metres": 9,
+  "length": 11.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -368.0180358886719,
+   124.53842163085938
+  ]
+ },
+ {
+  "id": 1019677039,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3288718794868286,
+  "metres": 13,
+  "length": 15.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -368.67645263671875,
+   161.25387573242188
+  ]
+ },
+ {
+  "id": 1019677040,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3572448965460846,
+  "metres": 11.9,
+  "length": 13.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -363.689208984375,
+   150.88047790527344
+  ]
+ },
+ {
+  "id": 1019677041,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3487166904515187,
+  "metres": 5.2,
+  "length": 7.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -373.03302001953125,
+   209.42701721191406
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677042,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3185945303444906,
+  "metres": 21.8,
+  "length": 24.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -365.0303649902344,
+   189.77835083007812
+  ]
+ },
+ {
+  "id": 1019677043,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3654904297117607,
+  "metres": 19.7,
+  "length": 22.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -301.33880615234375,
+   88.37510681152344
+  ]
+ },
+ {
+  "id": 1019677044,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3614705463010317,
+  "metres": 12.7,
+  "length": 15.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -293.36553955078125,
+   99.61770629882812
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677045,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3346686218054478,
+  "metres": 14.4,
+  "length": 16.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -258.55535888671875,
+   68.85384368896484
+  ]
+ },
+ {
+  "id": 1019677046,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.318162906056436,
+  "metres": 7.5,
+  "length": 9.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -250.857177734375,
+   76.83672332763672
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677047,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.352518873812773,
+  "metres": 11.9,
+  "length": 14.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -265.9932861328125,
+   70.71377563476562
+  ]
+ },
+ {
+  "id": 1019677048,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3517093620398914,
+  "metres": 10.4,
+  "length": 12.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -237.06500244140625,
+   67.99282836914062
+  ]
+ },
+ {
+  "id": 1019677049,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3046394759063484,
+  "metres": 21.8,
+  "length": 24.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -183.19126892089844,
+   66.38552856445312
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677050,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.318596150352159,
+  "metres": 7.4,
+  "length": 9.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -180.837890625,
+   82.45601654052734
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677051,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3133161287935278,
+  "metres": 4,
+  "length": 6.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -211.2149658203125,
+   82.08314514160156
+  ]
+ },
+ {
+  "id": 1019677052,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3381771144233188,
+  "metres": 4.1,
+  "length": 6.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -149.60488891601562,
+   103.7160415649414
+  ]
+ },
+ {
+  "id": 1019677053,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.0161378372610272,
+  "metres": 3.5,
+  "length": 5.5,
+  "missing": 0,
+  "gap": 2,
+  "end": [
+   -137.4253692626953,
+   123.91093444824219
+  ]
+ },
+ {
+  "id": 1019677054,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3186381215411997,
+  "metres": 6.9,
+  "length": 9.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -149.54307556152344,
+   139.32077026367188
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677055,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3169973628917893,
+  "metres": 12.8,
+  "length": 15.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -139.08204650878906,
+   133.58419799804688
+  ]
+ },
+ {
+  "id": 1019677056,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3576195984013393,
+  "metres": 6.3,
+  "length": 8.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -145.55548095703125,
+   169.1436767578125
+  ]
+ },
+ {
+  "id": 1019677057,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.30453129194543,
+  "metres": 10.4,
+  "length": 12.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -199.53970336914062,
+   230.43780517578125
+  ]
+ },
+ {
+  "id": 1019677058,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3607266033359147,
+  "metres": 15.4,
+  "length": 17.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -182.29421997070312,
+   225.6444091796875
+  ]
+ },
+ {
+  "id": 1019677059,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.339003439165992,
+  "metres": 4.8,
+  "length": 7.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -239.9829559326172,
+   238.17066955566406
+  ]
+ },
+ {
+  "id": 1019677060,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.9578501923325258,
+  "metres": 3.3,
+  "length": 5.3,
+  "missing": 0,
+  "gap": 2,
+  "end": [
+   -272.38604736328125,
+   244.76898193359375
+  ]
+ },
+ {
+  "id": 1019677061,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3450684150215033,
+  "metres": 16,
+  "length": 18.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -218.94595336914062,
+   166.7460174560547
+  ]
+ },
+ {
+  "id": 1019677062,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.342214471145857,
+  "metres": 14.8,
+  "length": 17.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -228.71844482421875,
+   166.8985137939453
+  ]
+ },
+ {
+  "id": 1019677063,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.362024161200887,
+  "metres": 8.3,
+  "length": 10.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -223.95526123046875,
+   170.51783752441406
+  ]
+ },
+ {
+  "id": 1019677064,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3328228785494125,
+  "metres": 6,
+  "length": 8.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -284.3880615234375,
+   173.01229858398438
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677065,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3644553450214483,
+  "metres": 25.3,
+  "length": 27.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -294.2810974121094,
+   180.6880645751953
+  ]
+ },
+ {
+  "id": 1019677066,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3410039596642696,
+  "metres": 33.7,
+  "length": 36.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -408.39447021484375,
+   88.78632354736328
+  ]
+ },
+ {
+  "id": 1019677072,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3554790585853715,
+  "metres": 8.9,
+  "length": 11.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -624.699951171875,
+   264.9949645996094
+  ]
+ },
+ {
+  "id": 1019677077,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.36665667340709,
+  "metres": 17.4,
+  "length": 19.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -681.1048583984375,
+   103.73353576660156
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677078,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3438539120166717,
+  "metres": 13.8,
+  "length": 16.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -627.46728515625,
+   65.25462341308594
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677079,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.360946294549801,
+  "metres": 23.6,
+  "length": 26,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -697.8914794921875,
+   372.1024169921875
+  ]
+ },
+ {
+  "id": 1019677080,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3381491936361494,
+  "metres": 25,
+  "length": 27.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -657.8842163085938,
+   346.83563232421875
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677081,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3402867949576374,
+  "metres": 27.2,
+  "length": 29.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -666.2559204101562,
+   297.5567321777344
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677082,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3175810497541454,
+  "metres": 11.2,
+  "length": 13.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -636.0760498046875,
+   306.16070556640625
+  ]
+ },
+ {
+  "id": 1019677083,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3028956906631346,
+  "metres": 30,
+  "length": 32.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -621.59814453125,
+   260.77935791015625
+  ]
+ },
+ {
+  "id": 1019677084,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3549680959440367,
+  "metres": 13.8,
+  "length": 16.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -619.6449584960938,
+   261.8768005371094
+  ]
+ },
+ {
+  "id": 1019677085,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.362399122848847,
+  "metres": 12.4,
+  "length": 15.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -612.072998046875,
+   257.64447021484375
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677086,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.325090348688937,
+  "metres": 9.6,
+  "length": 11.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -625.4684448242188,
+   254.5377655029297
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677087,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3537919465909347,
+  "metres": 20.9,
+  "length": 23.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -686.0104370117188,
+   227.35369873046875
+  ]
+ },
+ {
+  "id": 1019677088,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3198187406061335,
+  "metres": 11.3,
+  "length": 13.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -677.7230224609375,
+   237.65145874023438
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677090,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.8580258148781823,
+  "metres": 3.3,
+  "length": 5.2,
+  "missing": 0,
+  "gap": 1.9,
+  "end": [
+   -627.6699829101562,
+   189.72584533691406
+  ]
+ },
+ {
+  "id": 1019677091,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.786701264155441,
+  "metres": 3.1,
+  "length": 4.9,
+  "missing": 0,
+  "gap": 1.8,
+  "end": [
+   -648.339599609375,
+   207.1054229736328
+  ]
+ },
+ {
+  "id": 1019677092,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3070151083621724,
+  "metres": 52.7,
+  "length": 55,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -650.697265625,
+   203.72116088867188
+  ]
+ },
+ {
+  "id": 1019677093,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3057435483708293,
+  "metres": 4.1,
+  "length": 6.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -635.9397583007812,
+   158.95591735839844
+  ]
+ },
+ {
+  "id": 1019677094,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3614228242201363,
+  "metres": 5.2,
+  "length": 7.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -675.08203125,
+   141.9886932373047
+  ]
+ },
+ {
+  "id": 1019677095,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3495284370194285,
+  "metres": 16.7,
+  "length": 19.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -656.0993041992188,
+   132.9909210205078
+  ]
+ },
+ {
+  "id": 1019677096,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.316800236239198,
+  "metres": 9.4,
+  "length": 11.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -649.9533081054688,
+   121.5948486328125
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1019677097,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3462956173411067,
+  "metres": 10.1,
+  "length": 12.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -663.3549194335938,
+   114.03301239013672
+  ]
+ },
+ {
+  "id": 1019677098,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3629452742840473,
+  "metres": 10.2,
+  "length": 12.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -663.2996826171875,
+   102.26305389404297
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1042394968,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3166939067685437,
+  "metres": 9.8,
+  "length": 12.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -130.296630859375,
+   491.6998291015625
+  ]
+ },
+ {
+  "id": 1042394969,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.360421782361186,
+  "metres": 8.3,
+  "length": 10.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -137.00914001464844,
+   482.06646728515625
+  ]
+ },
+ {
+  "id": 1042394970,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.363251873626434,
+  "metres": 7.5,
+  "length": 9.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -141.8995819091797,
+   479.84429931640625
+  ]
+ },
+ {
+  "id": 1042394971,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3196329764826515,
+  "metres": 7.2,
+  "length": 9.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -184.19529724121094,
+   462.4098815917969
+  ]
+ },
+ {
+  "id": 1042394972,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3426607063451117,
+  "metres": 7.9,
+  "length": 10.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -243.748046875,
+   444.3256530761719
+  ]
+ },
+ {
+  "id": 1042394973,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3504645553409635,
+  "metres": 7.9,
+  "length": 10.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -248.04464721679688,
+   443.1436767578125
+  ]
+ },
+ {
+  "id": 1042394974,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.35679445413661,
+  "metres": 10.2,
+  "length": 12.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -398.2029724121094,
+   474.3452453613281
+  ]
+ },
+ {
+  "id": 1042394975,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.328487497352351,
+  "metres": 12.9,
+  "length": 15.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -384.3746643066406,
+   514.5764770507812
+  ]
+ },
+ {
+  "id": 1042394976,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.355150297653802,
+  "metres": 33.2,
+  "length": 35.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -356.9578857421875,
+   526.5748901367188
+  ]
+ },
+ {
+  "id": 1042394980,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.6953728620958726,
+  "metres": 3.1,
+  "length": 4.8,
+  "missing": 0,
+  "gap": 1.7,
+  "end": [
+   -393.0525817871094,
+   555.9069213867188
+  ]
+ },
+ {
+  "id": 1042394981,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.2061658589913915,
+  "metres": 2.1,
+  "length": 3.3,
+  "missing": 0,
+  "gap": 1.2,
+  "end": [
+   -389.2577209472656,
+   556.8115234375
+  ]
+ },
+ {
+  "id": 1042394982,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3690882432573654,
+  "metres": 5.6,
+  "length": 8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -385.75885009765625,
+   550.8314819335938
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1042394983,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.129755520391453,
+  "metres": 3.7,
+  "length": 5.8,
+  "missing": 0,
+  "gap": 2.1,
+  "end": [
+   -391.5202941894531,
+   552.4002685546875
+  ]
+ },
+ {
+  "id": 1042394984,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 0.06256078186152915,
+  "metres": 0.8,
+  "length": 0.8,
+  "missing": 0,
+  "gap": 0.1,
+  "end": [
+   -366.52264404296875,
+   558.7557373046875
+  ]
+ },
+ {
+  "id": 1227739412,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.307986683719332,
+  "metres": 12.1,
+  "length": 14.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -567.4556274414062,
+   536.9891357421875
+  ]
+ },
+ {
+  "id": 1227739413,
+  "name": "",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3506693830540213,
+  "metres": 73.4,
+  "length": 75.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -505.68310546875,
+   540.2136840820312
+  ]
+ },
+ {
+  "id": 1318158160,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.34436112635557,
+  "metres": 17.9,
+  "length": 20.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -137.63656616210938,
+   -33.70663070678711
+  ]
+ },
+ {
+  "id": 1318158162,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3284899900040807,
+  "metres": 42.5,
+  "length": 45,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -441.1080627441406,
+   146.12757873535156
+  ]
+ },
+ {
+  "id": 1318198498,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3677628703395786,
+  "metres": 28.8,
+  "length": 31.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -506.0926208496094,
+   436.9148864746094
+  ]
+ },
+ {
+  "id": 1318198499,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3156616167814152,
+  "metres": 12.3,
+  "length": 14.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -539.787841796875,
+   412.60040283203125
+  ]
+ },
+ {
+  "id": 1318198500,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3291833146769476,
+  "metres": 19.6,
+  "length": 21.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -535.6959838867188,
+   398.5675048828125
+  ]
+ },
+ {
+  "id": 1411681108,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 0.09304065014108509,
+  "metres": 1.8,
+  "length": 1.9,
+  "missing": 0,
+  "gap": 0.1,
+  "end": [
+   -779.6735229492188,
+   532.9190063476562
+  ]
+ },
+ {
+  "id": 1412619819,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.351345971731785,
+  "metres": 6.8,
+  "length": 9.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -400.2527160644531,
+   -234.6455535888672
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619820,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3521639000125556,
+  "metres": 6.6,
+  "length": 8.9,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -381.53411865234375,
+   -237.07940673828125
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619821,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3084467780122355,
+  "metres": 6.2,
+  "length": 8.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -390.47430419921875,
+   -246.59800720214844
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619829,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3382952001722375,
+  "metres": 9,
+  "length": 11.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -253.2336883544922,
+   -219.43862915039062
+  ]
+ },
+ {
+  "id": 1412619830,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3050562243832444,
+  "metres": 6,
+  "length": 8.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -247.0861358642578,
+   -190.1386260986328
+  ]
+ },
+ {
+  "id": 1412619831,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3197938631764434,
+  "metres": 11.5,
+  "length": 13.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -253.1963348388672,
+   -184.6993408203125
+  ]
+ },
+ {
+  "id": 1412619832,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3100533082348633,
+  "metres": 6.7,
+  "length": 9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -257.960205078125,
+   -183.91354370117188
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619833,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.359766896649808,
+  "metres": 6.9,
+  "length": 9.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -265.5404357910156,
+   -168.76182556152344
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619834,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.331084245155852,
+  "metres": 6.8,
+  "length": 9.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -272.9873962402344,
+   -152.87191772460938
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619835,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.189311321947571,
+  "metres": 3.7,
+  "length": 5.9,
+  "missing": 0,
+  "gap": 2.2,
+  "end": [
+   -272.208984375,
+   -124.60216522216797
+  ]
+ },
+ {
+  "id": 1412619836,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3597742114938125,
+  "metres": 5.2,
+  "length": 7.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -264.206298828125,
+   -119.495361328125
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619837,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.319876236050361,
+  "metres": 6.7,
+  "length": 9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -274.6778564453125,
+   -107.8119888305664
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619838,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3565106542883276,
+  "metres": 6,
+  "length": 8.4,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -261.19305419921875,
+   -102.15872955322266
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619839,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3364508334458667,
+  "metres": 6.2,
+  "length": 8.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -260.44989013671875,
+   -85.41596984863281
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619840,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.34367233214392,
+  "metres": 4.1,
+  "length": 6.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -268.8052673339844,
+   -89.632568359375
+  ]
+ },
+ {
+  "id": 1412619841,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3241780432447765,
+  "metres": 4.2,
+  "length": 6.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -271.45501708984375,
+   -71.15794372558594
+  ]
+ },
+ {
+  "id": 1412619842,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.339828165488611,
+  "metres": 5.3,
+  "length": 7.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -263.5962219238281,
+   -70.82323455810547
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619843,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.321076176260337,
+  "metres": 4.2,
+  "length": 6.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -218.30084228515625,
+   -137.96450805664062
+  ]
+ },
+ {
+  "id": 1412619844,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.369954006767897,
+  "metres": 6.2,
+  "length": 8.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -219.74571228027344,
+   -120.26325225830078
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619845,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3149850376708034,
+  "metres": 6.7,
+  "length": 9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -217.48147583007812,
+   -103.38383483886719
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619846,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3334879847837904,
+  "metres": 5.4,
+  "length": 7.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -210.44729614257812,
+   -88.3223648071289
+  ]
+ },
+ {
+  "id": 1412619847,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.357628507074734,
+  "metres": 7.7,
+  "length": 10.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -223.72784423828125,
+   -61.61259078979492
+  ]
+ },
+ {
+  "id": 1412619848,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.317393761131631,
+  "metres": 7.7,
+  "length": 10,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -132.5829315185547,
+   -53.711952209472656
+  ]
+ },
+ {
+  "id": 1412619849,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3291024771181186,
+  "metres": 13.3,
+  "length": 15.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -133.40667724609375,
+   -33.06697082519531
+  ]
+ },
+ {
+  "id": 1412619850,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3363556468261817,
+  "metres": 26.9,
+  "length": 29.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -150.6815185546875,
+   -14.016380310058594
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619979,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3329665216637006,
+  "metres": 6.2,
+  "length": 8.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -265.41448974609375,
+   243.04893493652344
+  ]
+ },
+ {
+  "id": 1412619980,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.342448688563387,
+  "metres": 13,
+  "length": 15.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -444.04571533203125,
+   147.8048553466797
+  ]
+ },
+ {
+  "id": 1412619981,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3606096316704344,
+  "metres": 19.3,
+  "length": 21.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -441.8178405761719,
+   145.9988555908203
+  ]
+ },
+ {
+  "id": 1412619982,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3359832296987206,
+  "metres": 7.4,
+  "length": 9.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -374.0132751464844,
+   169.8446502685547
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619983,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3266599286431253,
+  "metres": 11.2,
+  "length": 13.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -408.0585632324219,
+   88.5871353149414
+  ]
+ },
+ {
+  "id": 1412619984,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3624011574626143,
+  "metres": 5.9,
+  "length": 8.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -662.3080444335938,
+   124.67654418945312
+  ]
+ },
+ {
+  "id": 1412619985,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3585553940942723,
+  "metres": 5.6,
+  "length": 8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -651.147705078125,
+   139.6707305908203
+  ]
+ },
+ {
+  "id": 1412619986,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.2596598701735253,
+  "metres": 3.9,
+  "length": 6.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -626.4047241210938,
+   163.38735961914062
+  ]
+ },
+ {
+  "id": 1412619987,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3263570160871345,
+  "metres": 7.6,
+  "length": 9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -566.65478515625,
+   123.80833435058594
+  ]
+ },
+ {
+  "id": 1412619988,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.312219317312717,
+  "metres": 13.3,
+  "length": 15.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -566.8544921875,
+   115.69535064697266
+  ]
+ },
+ {
+  "id": 1412619989,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.310677556050384,
+  "metres": 9,
+  "length": 11.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -576.977294921875,
+   103.73426818847656
+  ]
+ },
+ {
+  "id": 1412619990,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.334993550098805,
+  "metres": 12.2,
+  "length": 14.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -576.6947631835938,
+   178.62539672851562
+  ]
+ },
+ {
+  "id": 1412619991,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3031020716312005,
+  "metres": 9.5,
+  "length": 11.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -415.65582275390625,
+   547.6532592773438
+  ]
+ },
+ {
+  "id": 1412619992,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.32461385385184,
+  "metres": 25.5,
+  "length": 28,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -335.9073181152344,
+   533.8720703125
+  ]
+ },
+ {
+  "id": 1412619993,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.309518628275598,
+  "metres": 5.2,
+  "length": 7.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -394.2629699707031,
+   458.6436767578125
+  ]
+ },
+ {
+  "id": 1412619994,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3383332278636804,
+  "metres": 8.6,
+  "length": 10.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -396.39495849609375,
+   431.9653625488281
+  ]
+ },
+ {
+  "id": 1412619995,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3559567718110648,
+  "metres": 8.7,
+  "length": 11.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -387.504638671875,
+   450.6731872558594
+  ]
+ },
+ {
+  "id": 1412619996,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.315096923025265,
+  "metres": 10.6,
+  "length": 13,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -356.18646240234375,
+   435.07757568359375
+  ]
+ },
+ {
+  "id": 1412619997,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3298271316966117,
+  "metres": 10.6,
+  "length": 13.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -294.4631652832031,
+   440.7995910644531
+  ]
+ },
+ {
+  "id": 1412619998,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.304598688247436,
+  "metres": 26.9,
+  "length": 29.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -199.85525512695312,
+   457.1023254394531
+  ]
+ },
+ {
+  "id": 1412619999,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3062260496248266,
+  "metres": 9.3,
+  "length": 11.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -221.80026245117188,
+   450.3089599609375
+  ]
+ },
+ {
+  "id": 1412620000,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3361325449261146,
+  "metres": 7.8,
+  "length": 10.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -117.74090576171875,
+   493.5375061035156
+  ]
+ },
+ {
+  "id": 1450412758,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.35177534141818,
+  "metres": 5.4,
+  "length": 7.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -489.62750244140625,
+   522.3250122070312
+  ]
+ },
+ {
+  "id": 1450412759,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.369266864534731,
+  "metres": 6.6,
+  "length": 9,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -492.08221435546875,
+   529.9057006835938
+  ]
+ },
+ {
+  "id": 1450412760,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.343111740034143,
+  "metres": 7.6,
+  "length": 9.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -479.2872619628906,
+   519.0473022460938
+  ]
+ },
+ {
+  "id": 1450412761,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.343881396948952,
+  "metres": 7.2,
+  "length": 9.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -476.58404541015625,
+   510.4325256347656
+  ]
+ },
+ {
+  "id": 1450412762,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3382853421087626,
+  "metres": 6.8,
+  "length": 9.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -464.6060485839844,
+   499.84716796875
+  ]
+ },
+ {
+  "id": 1450412763,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.331767096072906,
+  "metres": 9.8,
+  "length": 12.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -568.0786743164062,
+   396.7491455078125
+  ]
+ },
+ {
+  "id": 1450412764,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.348075973242226,
+  "metres": 14.4,
+  "length": 16.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -491.5551452636719,
+   408.2736511230469
+  ]
+ },
+ {
+  "id": 1450412765,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3347021383353255,
+  "metres": 6.1,
+  "length": 8.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -513.1769409179688,
+   403.52581787109375
+  ]
+ },
+ {
+  "id": 1450412766,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.310730628632059,
+  "metres": 16.3,
+  "length": 18.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -510.899169921875,
+   408.7694091796875
+  ]
+ },
+ {
+  "id": 1450412767,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.313434867154341,
+  "metres": 11.2,
+  "length": 13.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -467.7799072265625,
+   413.5448303222656
+  ]
+ },
+ {
+  "id": 1450412768,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3108518871881296,
+  "metres": 11.3,
+  "length": 13.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -446.1602783203125,
+   418.3016357421875
+  ]
+ },
+ {
+  "id": 1450412769,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3161649588947504,
+  "metres": 6.4,
+  "length": 8.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -458.54742431640625,
+   420.310546875
+  ]
+ },
+ {
+  "id": 1450412770,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.355317935714631,
+  "metres": 14.5,
+  "length": 16.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -312.15167236328125,
+   434.27874755859375
+  ]
+ },
+ {
+  "id": 1450412771,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3499099615079673,
+  "metres": 8.9,
+  "length": 11.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -270.39520263671875,
+   439.69140625
+  ]
+ },
+ {
+  "id": 1450412772,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.333681077746797,
+  "metres": 6.9,
+  "length": 9.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -162.86862182617188,
+   471.055908203125
+  ]
+ },
+ {
+  "id": 1456097270,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3331806623243807,
+  "metres": 5.2,
+  "length": 7.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -293.20806884765625,
+   87.7756576538086
+  ]
+ },
+ {
+  "id": 1456097275,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3267952218946606,
+  "metres": 11.4,
+  "length": 14,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -219.56741333007812,
+   169.32403564453125
+  ]
+ },
+ {
+  "id": 1456097277,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.2273347288299017,
+  "metres": 4,
+  "length": 6.2,
+  "missing": 0,
+  "gap": 2.2,
+  "end": [
+   -251.37484741210938,
+   175.3383026123047
+  ]
+ },
+ {
+  "id": 1456097279,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3126476224591075,
+  "metres": 6.5,
+  "length": 8.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -256.17333984375,
+   171.60934448242188
+  ]
+ },
+ {
+  "id": 1456097281,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.341317175420294,
+  "metres": 10.4,
+  "length": 12.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -285.3027038574219,
+   188.27362060546875
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1456097286,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.36638656645785,
+  "metres": 7.7,
+  "length": 10.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -424.5180358886719,
+   190.7987823486328
+  ]
+ },
+ {
+  "id": 1559887514,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.32145132153297,
+  "metres": 16.7,
+  "length": 19.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -285.979248046875,
+   -131.25360107421875
+  ]
+ },
+ {
+  "id": 1559887515,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.337255282386706,
+  "metres": 13.1,
+  "length": 15.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -272.3620300292969,
+   -136.48634338378906
+  ]
+ },
+ {
+  "id": 1559889271,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3031861246615595,
+  "metres": 18.4,
+  "length": 20.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -172.6739044189453,
+   266.4168701171875
+  ]
+ },
+ {
+  "id": 1559889272,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.346211360640902,
+  "metres": 8.1,
+  "length": 10.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -560.8412475585938,
+   264.50537109375
+  ]
+ },
+ {
+  "id": 1559889273,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.339831030460766,
+  "metres": 5.8,
+  "length": 8.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -560.9852294921875,
+   273.7395935058594
+  ]
+ },
+ {
+  "id": 1559889274,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3064799370548545,
+  "metres": 5.3,
+  "length": 7.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -652.1727294921875,
+   253.1548614501953
+  ]
+ },
+ {
+  "id": 15089602,
+  "name": "Olshammarsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.320234946255086,
+  "metres": 279.7,
+  "length": 282.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   30.90294647216797,
+   466.4683837890625
+  ]
+ },
+ {
+  "id": 32820350,
+  "name": "Skogsängsvägen",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.356824208109052,
+  "metres": 256.3,
+  "length": 258.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -73.73592376708984,
+   556.6491088867188
+  ]
+ },
+ {
+  "id": 32820359,
+  "name": "Olshammarsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3240701920619644,
+  "metres": 40.5,
+  "length": 42.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   136.17929077148438,
+   414.0932312011719
+  ]
+ },
+ {
+  "id": 47927083,
+  "name": "Skälltorpsvägen",
+  "kind": "tertiary",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3565752760623107,
+  "metres": 29.2,
+  "length": 31.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   582.4310913085938,
+   161.01327514648438
+  ]
+ },
+ {
+  "id": 47932842,
+  "name": "Skälltorpsvägen",
+  "kind": "tertiary",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.306304883693183,
+  "metres": 409.9,
+  "length": 412.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   554.641357421875,
+   176.25726318359375
+  ]
+ },
+ {
+  "id": 88492021,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.336707862752462,
+  "metres": 23.4,
+  "length": 25.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   306.9075622558594,
+   373.62841796875
+  ]
+ },
+ {
+  "id": 88492022,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3592697009026535,
+  "metres": 56.4,
+  "length": 58.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   354.54144287109375,
+   264.18328857421875
+  ]
+ },
+ {
+  "id": 88492025,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3264312202432897,
+  "metres": 25.7,
+  "length": 28.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   369.7193298339844,
+   376.5614013671875
+  ]
+ },
+ {
+  "id": 88492026,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.305068752795951,
+  "metres": 15,
+  "length": 17.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   328.4954528808594,
+   273.0989685058594
+  ]
+ },
+ {
+  "id": 88492030,
+  "name": "Folke Filbyters Stig",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.2530717349039757,
+  "metres": 3.9,
+  "length": 6.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   462.5386047363281,
+   512.9248657226562
+  ]
+ },
+ {
+  "id": 88492032,
+  "name": "Folke Filbyters Stig",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.347982882333237,
+  "metres": 4.5,
+  "length": 6.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   347.6584167480469,
+   446.4808044433594
+  ]
+ },
+ {
+  "id": 88492042,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3588008399265763,
+  "metres": 214,
+  "length": 216.4,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   371.8018493652344,
+   276.1473083496094
+  ]
+ },
+ {
+  "id": 108236431,
+  "name": "Karolinernas Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.357744613779703,
+  "metres": 196.9,
+  "length": 199.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   492.6932067871094,
+   368.44097900390625
+  ]
+ },
+ {
+  "id": 108236432,
+  "name": "Övralidsgatan",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3527905645980516,
+  "metres": 537.3,
+  "length": 540.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   205.5892333984375,
+   446.167724609375
+  ]
+ },
+ {
+  "id": 108236435,
+  "name": "Heidenstams Gata",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3667369852965523,
+  "metres": 92.1,
+  "length": 94.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   582.9368896484375,
+   315.04046630859375
+  ]
+ },
+ {
+  "id": 108236447,
+  "name": "Backadalsgatan",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.353547775510194,
+  "metres": 52.3,
+  "length": 54.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   135.2209014892578,
+   507.54486083984375
+  ]
+ },
+ {
+  "id": 108236450,
+  "name": "Folke Filbyters Stig",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.365430617534632,
+  "metres": 433.7,
+  "length": 436.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   530.1679077148438,
+   558.0845336914062
+  ]
+ },
+ {
+  "id": 134646051,
+  "name": "Båtsman Grås Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.328313958261507,
+  "metres": 72.1,
+  "length": 74.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   23.95214080810547,
+   -155.7192840576172
+  ]
+ },
+ {
+  "id": 134646052,
+  "name": "Båtsman Grås Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3475569173690665,
+  "metres": 25.3,
+  "length": 27.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -7.169044017791748,
+   -127.30695343017578
+  ]
+ },
+ {
+  "id": 134646053,
+  "name": "Båtsman Grås Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3215036370612983,
+  "metres": 50.9,
+  "length": 53.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   78.48371124267578,
+   -175.2646026611328
+  ]
+ },
+ {
+  "id": 134646054,
+  "name": "Båtsman Bleks Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3030031091733623,
+  "metres": 119.3,
+  "length": 121.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -37.1097412109375,
+   -25.038925170898438
+  ]
+ },
+ {
+  "id": 134646055,
+  "name": "Båtsman Bleks Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.360437222509753,
+  "metres": 194.6,
+  "length": 197.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   57.677024841308594,
+   -9.585597038269043
+  ]
+ },
+ {
+  "id": 134646067,
+  "name": "Båtsman Grås Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.36294190872507,
+  "metres": 380.6,
+  "length": 383.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   173.54042053222656,
+   -228.58828735351562
+  ]
+ },
+ {
+  "id": 171281750,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.321925689892429,
+  "metres": 120.4,
+  "length": 122.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -53.783729553222656,
+   378.76409912109375
+  ]
+ },
+ {
+  "id": 172394160,
+  "name": "Karolinernas Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 0.03886309260406593,
+  "metres": 0.5,
+  "length": 0.5,
+  "missing": 0,
+  "gap": 0,
+  "end": [
+   584.3983764648438,
+   414.09869384765625
+  ]
+ },
+ {
+  "id": 175792649,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.331089356629109,
+  "metres": 24.6,
+  "length": 27.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   383.93853759765625,
+   291.3979187011719
+  ]
+ },
+ {
+  "id": 619106724,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3073402051936616,
+  "metres": 135,
+  "length": 137,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   180.8924560546875,
+   323.81103515625
+  ]
+ },
+ {
+  "id": 842481134,
+  "name": "Litteraturgatan",
+  "kind": "tertiary",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3499091093262257,
+  "metres": 43.2,
+  "length": 45.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   559.23974609375,
+   174.76695251464844
+  ]
+ },
+ {
+  "id": 998501698,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.333583679918272,
+  "metres": 18,
+  "length": 20.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -53.8067741394043,
+   556.8975219726562
+  ]
+ },
+ {
+  "id": 998501699,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3396441244400177,
+  "metres": 31.3,
+  "length": 33.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   127.4349136352539,
+   544.1109619140625
+  ]
+ },
+ {
+  "id": 998501700,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3084727910957987,
+  "metres": 22.9,
+  "length": 25.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   102.52716827392578,
+   521.2095336914062
+  ]
+ },
+ {
+  "id": 998501701,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.341421108966138,
+  "metres": 45.6,
+  "length": 48,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   66.6803207397461,
+   537.755615234375
+  ]
+ },
+ {
+  "id": 998501702,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3548606954999007,
+  "metres": 13.6,
+  "length": 16,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -37.764068603515625,
+   526.7369384765625
+  ]
+ },
+ {
+  "id": 998501703,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3502486375206835,
+  "metres": 26.4,
+  "length": 28.9,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -5.193243026733398,
+   525.98486328125
+  ]
+ },
+ {
+  "id": 998501705,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3433342749781847,
+  "metres": 47.2,
+  "length": 49.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   34.03771209716797,
+   528.9718017578125
+  ]
+ },
+ {
+  "id": 1042394966,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.320806869177903,
+  "metres": 12.5,
+  "length": 14.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   130.8159637451172,
+   551.612060546875
+  ]
+ },
+ {
+  "id": 1042394967,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3341574356758614,
+  "metres": 9.8,
+  "length": 12.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -51.85791015625,
+   523.7492065429688
+  ]
+ },
+ {
+  "id": 1103112444,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3620078906922704,
+  "metres": 9,
+  "length": 11.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   286.8377990722656,
+   435.8937683105469
+  ]
+ },
+ {
+  "id": 1103153538,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.36089307787077,
+  "metres": 5.7,
+  "length": 8.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   219.15383911132812,
+   444.96197509765625
+  ]
+ },
+ {
+  "id": 1227739410,
+  "name": "Olshammarsgatan",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3678387157920473,
+  "metres": 37.6,
+  "length": 40,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   120.57286071777344,
+   430.1061096191406
+  ]
+ },
+ {
+  "id": 1281811053,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.8209500592632981,
+  "metres": 3.3,
+  "length": 5.1,
+  "missing": 0,
+  "gap": 1.8,
+  "end": [
+   -18.342601776123047,
+   501.7565612792969
+  ]
+ },
+ {
+  "id": 1298761232,
+  "name": "Litteraturgatan",
+  "kind": "tertiary",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.8565134840807442,
+  "metres": 3.3,
+  "length": 5.2,
+  "missing": 0,
+  "gap": 1.9,
+  "end": [
+   582.2183837890625,
+   213.27220153808594
+  ]
+ },
+ {
+  "id": 1303214322,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.31377416475228,
+  "metres": 30.3,
+  "length": 32.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   171.05686950683594,
+   348.07647705078125
+  ]
+ },
+ {
+  "id": 1303214326,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3503623158610765,
+  "metres": 197.7,
+  "length": 200,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   374.63897705078125,
+   293.073974609375
+  ]
+ },
+ {
+  "id": 1303214329,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3600866174070236,
+  "metres": 74.9,
+  "length": 77.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   442.11895751953125,
+   279.77587890625
+  ]
+ },
+ {
+  "id": 1324627808,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3344618582799868,
+  "metres": 18.4,
+  "length": 20.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   153.91343688964844,
+   212.5089111328125
+  ]
+ },
+ {
+  "id": 1368364249,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.1902094009415256,
+  "metres": 3.6,
+  "length": 5.9,
+  "missing": 0,
+  "gap": 2.2,
+  "end": [
+   295.0911865234375,
+   279.2838134765625
+  ]
+ },
+ {
+  "id": 1412619851,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3635698983563866,
+  "metres": 4.7,
+  "length": 7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   79.65652465820312,
+   -9.67802906036377
+  ]
+ },
+ {
+  "id": 1412619852,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.351778826548425,
+  "metres": 7.9,
+  "length": 10.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   76.48680114746094,
+   -19.26922607421875
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619853,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.087414612973321,
+  "metres": 3.6,
+  "length": 5.7,
+  "missing": 0,
+  "gap": 2.1,
+  "end": [
+   -2.183084487915039,
+   57.9595832824707
+  ]
+ },
+ {
+  "id": 1412619854,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.326066985728584,
+  "metres": 9.4,
+  "length": 11.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   2.2334530353546143,
+   55.550106048583984
+  ]
+ },
+ {
+  "id": 1412619855,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.324341581827719,
+  "metres": 10.2,
+  "length": 12.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   4.444479942321777,
+   61.49876403808594
+  ]
+ },
+ {
+  "id": 1412619856,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3578575279219023,
+  "metres": 5.5,
+  "length": 7.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   26.371784210205078,
+   63.611572265625
+  ]
+ },
+ {
+  "id": 1412619857,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.363093146748503,
+  "metres": 4.6,
+  "length": 7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   56.55220031738281,
+   39.947792053222656
+  ]
+ },
+ {
+  "id": 1412619858,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3211609272621923,
+  "metres": 4.3,
+  "length": 6.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   51.2186279296875,
+   48.486106872558594
+  ]
+ },
+ {
+  "id": 1412619859,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.331389115915231,
+  "metres": 4.4,
+  "length": 6.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   53.24894714355469,
+   35.45815658569336
+  ]
+ },
+ {
+  "id": 1412619860,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.329258551601625,
+  "metres": 5.6,
+  "length": 8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   62.91592025756836,
+   31.291709899902344
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619861,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.8760048088296912,
+  "metres": 3.3,
+  "length": 5.2,
+  "missing": 0,
+  "gap": 1.9,
+  "end": [
+   58.227561950683594,
+   8.502889633178711
+  ]
+ },
+ {
+  "id": 1412619862,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.34874753173215,
+  "metres": 6.3,
+  "length": 8.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   54.319175720214844,
+   -13.608392715454102
+  ]
+ },
+ {
+  "id": 1412619863,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3258865430302285,
+  "metres": 5.9,
+  "length": 8.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   23.18288230895996,
+   -14.082307815551758
+  ]
+ },
+ {
+  "id": 1412619864,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.299250707848125,
+  "metres": 4.3,
+  "length": 6.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -11.087623596191406,
+   -15.185938835144043
+  ]
+ },
+ {
+  "id": 1412619865,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.168349764957266,
+  "metres": 3.7,
+  "length": 5.9,
+  "missing": 0,
+  "gap": 2.2,
+  "end": [
+   16.41147232055664,
+   -9.871756553649902
+  ]
+ },
+ {
+  "id": 1412619866,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.307375623571094,
+  "metres": 6.3,
+  "length": 8.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -20.544301986694336,
+   6.627068042755127
+  ]
+ },
+ {
+  "id": 1412619867,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3226587887854455,
+  "metres": 6.8,
+  "length": 9.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -20.779996871948242,
+   16.155292510986328
+  ]
+ },
+ {
+  "id": 1412619868,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3508063305144913,
+  "metres": 5.9,
+  "length": 8.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -16.315977096557617,
+   17.26384735107422
+  ]
+ },
+ {
+  "id": 1412619869,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3683847951850825,
+  "metres": 5.6,
+  "length": 8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -12.29310417175293,
+   26.978330612182617
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619870,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3190601904906902,
+  "metres": 5.8,
+  "length": 8.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -19.529943466186523,
+   32.513484954833984
+  ]
+ },
+ {
+  "id": 1412620002,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3538728018361743,
+  "metres": 9.1,
+  "length": 11.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -52.02169418334961,
+   518.3840942382812
+  ]
+ },
+ {
+  "id": 1450412773,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3565011435127508,
+  "metres": 8.9,
+  "length": 11.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -82.55301666259766,
+   514.9794921875
+  ]
+ },
+ {
+  "id": 1450412774,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.333820680008267,
+  "metres": 9.8,
+  "length": 12.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   46.71437454223633,
+   495.6877136230469
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1450412775,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3148029619352037,
+  "metres": 11.5,
+  "length": 13.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   133.2075958251953,
+   538.0733642578125
+  ]
+ },
+ {
+  "id": 1456097287,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3317394483457314,
+  "metres": 6.6,
+  "length": 8.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   31.78148078918457,
+   -13.94173812866211
+  ]
+ },
+ {
+  "id": 15089614,
+  "name": "Båtsman Hisings Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.329492452930374,
+  "metres": 697,
+  "length": 700.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -110.37936401367188,
+   -768.5099487304688
+  ]
+ },
+ {
+  "id": 78331123,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3132507114697267,
+  "metres": 378.6,
+  "length": 380.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -164.12437438964844,
+   -316.12518310546875
+  ]
+ },
+ {
+  "id": 134646059,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3275195065355008,
+  "metres": 21.1,
+  "length": 23.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -329.6193542480469,
+   -506.0472412109375
+  ]
+ },
+ {
+  "id": 134646060,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.315050909716859,
+  "metres": 229.1,
+  "length": 231.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -276.00445556640625,
+   -424.5408630371094
+  ]
+ },
+ {
+  "id": 134646062,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3094326038170827,
+  "metres": 52.4,
+  "length": 54.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -387.969482421875,
+   -345.6790771484375
+  ]
+ },
+ {
+  "id": 134646064,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3155330100896534,
+  "metres": 46,
+  "length": 48.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -441.6244812011719,
+   -322.3533935546875
+  ]
+ },
+ {
+  "id": 134646065,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3619952691219313,
+  "metres": 93.1,
+  "length": 95.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -198.23294067382812,
+   -421.1087341308594
+  ]
+ },
+ {
+  "id": 134646066,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3221364105037012,
+  "metres": 65.6,
+  "length": 67.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -217.2499542236328,
+   -433.40533447265625
+  ]
+ },
+ {
+  "id": 175792607,
+  "name": "Båtsman Dubbels Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.309375042133467,
+  "metres": 359.2,
+  "length": 361.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -109.29360961914062,
+   -674.9537353515625
+  ]
+ },
+ {
+  "id": 351828516,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 2,
+  "endpoint": 2.3083307643458757,
+  "metres": 286.6,
+  "length": 283.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -203.98046875,
+   -411.44891357421875
+  ]
+ },
+ {
+  "id": 351828518,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 1,
+  "endpoint": 2.317042828562294,
+  "metres": 328.9,
+  "length": 328.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -329.65673828125,
+   -494.7230224609375
+  ]
+ },
+ {
+  "id": 351828522,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.35028995599546,
+  "metres": 79.6,
+  "length": 82.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -241.71731567382812,
+   -355.57958984375
+  ]
+ },
+ {
+  "id": 351881773,
+  "name": "Båtsman Hisings Gata",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3320637989505055,
+  "metres": 229.1,
+  "length": 232.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -58.14973831176758,
+   -547.4125366210938
+  ]
+ },
+ {
+  "id": 351881774,
+  "name": "Båtsman Hisings Gata",
+  "kind": "living_street",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3538149988825188,
+  "metres": 32.3,
+  "length": 34.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -77.55723571777344,
+   -571.5811767578125
+  ]
+ },
+ {
+  "id": 708533154,
+  "name": "Båtsman Dubbels Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3595337072927296,
+  "metres": 31.5,
+  "length": 33.9,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -287.2420654296875,
+   -631.3952026367188
+  ]
+ },
+ {
+  "id": 949730531,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3079071399976017,
+  "metres": 10.2,
+  "length": 12.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -97.54878997802734,
+   -860.1443481445312
+  ]
+ },
+ {
+  "id": 949730532,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.345476588037938,
+  "metres": 5.8,
+  "length": 8.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -103.34040069580078,
+   -858.5418090820312
+  ]
+ },
+ {
+  "id": 949730534,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.8659392262978771,
+  "metres": 3.2,
+  "length": 5.1,
+  "missing": 0,
+  "gap": 1.9,
+  "end": [
+   -112.29639434814453,
+   -837.3519287109375
+  ]
+ },
+ {
+  "id": 949730538,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3575640176736754,
+  "metres": 7.4,
+  "length": 9.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -120.68960571289062,
+   -800.4480590820312
+  ]
+ },
+ {
+  "id": 949730539,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3394620136513993,
+  "metres": 8.6,
+  "length": 11,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -120.15605163574219,
+   -787.6685791015625
+  ]
+ },
+ {
+  "id": 949730540,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3049692829376074,
+  "metres": 7,
+  "length": 9.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -121.07286834716797,
+   -815.3934326171875
+  ]
+ },
+ {
+  "id": 949730541,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3159046991004026,
+  "metres": 6.8,
+  "length": 9.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -121.95796966552734,
+   -737.1727294921875
+  ]
+ },
+ {
+  "id": 949730542,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3513326052595667,
+  "metres": 5.6,
+  "length": 8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -122.30703735351562,
+   -750.1632690429688
+  ]
+ },
+ {
+  "id": 949730543,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.353199193287944,
+  "metres": 5.9,
+  "length": 8.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -124.34603881835938,
+   -719.6066284179688
+  ]
+ },
+ {
+  "id": 949730544,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3270454693092524,
+  "metres": 5.3,
+  "length": 7.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -149.9849395751953,
+   -722.1836547851562
+  ]
+ },
+ {
+  "id": 949730545,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.348523880571414,
+  "metres": 9.6,
+  "length": 12,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -159.15487670898438,
+   -727.1365966796875
+  ]
+ },
+ {
+  "id": 949730546,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.324236638959716,
+  "metres": 9.1,
+  "length": 11.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -112.22662353515625,
+   -687.1760864257812
+  ]
+ },
+ {
+  "id": 949730551,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.360315939713725,
+  "metres": 5.9,
+  "length": 8.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -125.2320327758789,
+   -661.8311157226562
+  ]
+ },
+ {
+  "id": 949730555,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.347651247644087,
+  "metres": 14.7,
+  "length": 17.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -123.38208770751953,
+   -698.1759033203125
+  ]
+ },
+ {
+  "id": 949730556,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3162287149455403,
+  "metres": 8,
+  "length": 10.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -152.64974975585938,
+   -638.5842895507812
+  ]
+ },
+ {
+  "id": 949730558,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.366896032025867,
+  "metres": 5.4,
+  "length": 7.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -250.285888671875,
+   -623.0400390625
+  ]
+ },
+ {
+  "id": 949730559,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.345317135774143,
+  "metres": 9,
+  "length": 11.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -253.68930053710938,
+   -646.1560668945312
+  ]
+ },
+ {
+  "id": 949730560,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.337819310377169,
+  "metres": 7,
+  "length": 9.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -290.25811767578125,
+   -631.6130981445312
+  ]
+ },
+ {
+  "id": 949730561,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.335301216785862,
+  "metres": 5.3,
+  "length": 7.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -224.07077026367188,
+   -681.3306274414062
+  ]
+ },
+ {
+  "id": 949730562,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3660234214361124,
+  "metres": 5.5,
+  "length": 7.9,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -207.74041748046875,
+   -703.974609375
+  ]
+ },
+ {
+  "id": 949730563,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3511668257760716,
+  "metres": 7,
+  "length": 9.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -190.6487579345703,
+   -723.5052490234375
+  ]
+ },
+ {
+  "id": 949730564,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.329074205021605,
+  "metres": 17.6,
+  "length": 19.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -183.1236114501953,
+   -726.4892578125
+  ]
+ },
+ {
+  "id": 998564740,
+  "name": "Båtsman Lustigs Gata",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3491616364586787,
+  "metres": 33.5,
+  "length": 35.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -436.35198974609375,
+   -278.8134765625
+  ]
+ },
+ {
+  "id": 1101048121,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 0.16336219581895506,
+  "metres": 1.9,
+  "length": 2.1,
+  "missing": 0,
+  "gap": 0.2,
+  "end": [
+   -780.2184448242188,
+   -947.002685546875
+  ]
+ },
+ {
+  "id": 1104057125,
+  "name": "Plockerotegatan",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3306786805531003,
+  "metres": 118.7,
+  "length": 121.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -155.19952392578125,
+   -322.26202392578125
+  ]
+ },
+ {
+  "id": 1263295986,
+  "name": "Plockerotegatan",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3296792313802057,
+  "metres": 47.2,
+  "length": 49.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -140.52883911132812,
+   -312.6474914550781
+  ]
+ },
+ {
+  "id": 1412619804,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3055632143134477,
+  "metres": 7.5,
+  "length": 9.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -291.3501281738281,
+   -397.1614074707031
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619805,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.329876467554213,
+  "metres": 7.1,
+  "length": 9.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -302.2170104980469,
+   -382.56353759765625
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619806,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.308172692636174,
+  "metres": 5.4,
+  "length": 7.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -316.1639404296875,
+   -369.8578186035156
+  ]
+ },
+ {
+  "id": 1412619807,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3476884066277806,
+  "metres": 7,
+  "length": 9.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -325.05816650390625,
+   -351.1964416503906
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619808,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3326437729667724,
+  "metres": 6.8,
+  "length": 9.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -340.5865478515625,
+   -341.37115478515625
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619809,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.312500772095347,
+  "metres": 9.4,
+  "length": 11.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -353.8071594238281,
+   -329.6610107421875
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619810,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3396384764827878,
+  "metres": 4,
+  "length": 6.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -382.32208251953125,
+   -341.1240539550781
+  ]
+ },
+ {
+  "id": 1412619811,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3633462951743773,
+  "metres": 7.7,
+  "length": 10,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -400.4665832519531,
+   -334.70098876953125
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619812,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3687113068400225,
+  "metres": 4.1,
+  "length": 6.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -417.9462585449219,
+   -335.4176940917969
+  ]
+ },
+ {
+  "id": 1412619813,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.0771034228617435,
+  "metres": 3.6,
+  "length": 5.7,
+  "missing": 0,
+  "gap": 2.1,
+  "end": [
+   -458.5494384765625,
+   -318.5606994628906
+  ]
+ },
+ {
+  "id": 1412619814,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3448956804660384,
+  "metres": 5.8,
+  "length": 8.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -446.43585205078125,
+   -329.20697021484375
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619815,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.351476365267964,
+  "metres": 6.4,
+  "length": 8.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -408.3775329589844,
+   -347.48492431640625
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619816,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.356879992476942,
+  "metres": 5.8,
+  "length": 8.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -421.55841064453125,
+   -342.8011779785156
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619817,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.342574028259768,
+  "metres": 5.6,
+  "length": 8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -432.2810974121094,
+   -337.1404724121094
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619822,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.335247804078154,
+  "metres": 6.1,
+  "length": 8.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -372.8218994140625,
+   -251.2305908203125
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619823,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3611995725037307,
+  "metres": 6.2,
+  "length": 8.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -381.0644836425781,
+   -261.2505798339844
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619824,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.318546914479416,
+  "metres": 4.4,
+  "length": 6.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -368.1706237792969,
+   -269.8543701171875
+  ]
+ },
+ {
+  "id": 1412619825,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3125978211475617,
+  "metres": 6.2,
+  "length": 8.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -374.2442626953125,
+   -278.0522155761719
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619826,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.342832258161804,
+  "metres": 10.1,
+  "length": 12.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -354.052734375,
+   -304.97314453125
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619827,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3154412471236596,
+  "metres": 6.2,
+  "length": 8.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -370.1648864746094,
+   -293.5337829589844
+  ],
+  "reverse": true
+ },
+ {
+  "id": 1412619828,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.323081480854994,
+  "metres": 8,
+  "length": 9.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -362.205810546875,
+   -290.5249938964844
+  ]
+ },
+ {
+  "id": 1450412789,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3693731578952955,
+  "metres": 6.1,
+  "length": 8.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -107.36265563964844,
+   -838.0202026367188
+  ]
+ },
+ {
+  "id": 1450412790,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3621541527150542,
+  "metres": 6.8,
+  "length": 9.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -123.0380859375,
+   -794.7911376953125
+  ]
+ },
+ {
+  "id": 1450412791,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3334273460246124,
+  "metres": 12.9,
+  "length": 15.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -257.4472961425781,
+   -637.5308227539062
+  ]
+ },
+ {
+  "id": 1450412792,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3332657777833328,
+  "metres": 4.8,
+  "length": 7.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -224.2450714111328,
+   -613.1019897460938
+  ]
+ },
+ {
+  "id": 1450412793,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3206400631441535,
+  "metres": 7.1,
+  "length": 9.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -182.2643280029297,
+   -589.2272338867188
+  ]
+ },
+ {
+  "id": 1450412794,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3069665158515837,
+  "metres": 4.8,
+  "length": 7.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -171.51290893554688,
+   -617.7888793945312
+  ]
+ },
+ {
+  "id": 1450412795,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3471363944725807,
+  "metres": 4.2,
+  "length": 6.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -179.84210205078125,
+   -597.3883666992188
+  ]
+ },
+ {
+  "id": 1450412796,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3578934043834994,
+  "metres": 4.7,
+  "length": 7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -152.62083435058594,
+   -631.651611328125
+  ]
+ },
+ {
+  "id": 1450412797,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3171851226660642,
+  "metres": 5.5,
+  "length": 7.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -134.55087280273438,
+   -652.5361328125
+  ]
+ },
+ {
+  "id": 58729629,
+  "name": "Båtsman Kapers Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3562275984579397,
+  "metres": 129.8,
+  "length": 132.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -31.90941047668457,
+   -467.337646484375
+  ]
+ },
+ {
+  "id": 94519574,
+  "name": "",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.343115189339926,
+  "metres": 138.6,
+  "length": 141,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   206.4488067626953,
+   -763.3646240234375
+  ]
+ },
+ {
+  "id": 94519597,
+  "name": "",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3623087045843727,
+  "metres": 320.9,
+  "length": 323.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   365.7270202636719,
+   -898.8958129882812
+  ]
+ },
+ {
+  "id": 95040988,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3343459161915714,
+  "metres": 61.1,
+  "length": 63.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   212.35487365722656,
+   -793.5965576171875
+  ]
+ },
+ {
+  "id": 95040989,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.357899495017099,
+  "metres": 91.6,
+  "length": 94,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   512.5230102539062,
+   -988.7803955078125
+  ]
+ },
+ {
+  "id": 95040990,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.307296692857388,
+  "metres": 85.1,
+  "length": 87.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   181.3678436279297,
+   -894.5050048828125
+  ]
+ },
+ {
+  "id": 95075934,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.328778477234945,
+  "metres": 77.1,
+  "length": 79.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   498.8683166503906,
+   -845.1705322265625
+  ]
+ },
+ {
+  "id": 95282426,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3194359242389697,
+  "metres": 22.9,
+  "length": 25.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   299.0474853515625,
+   -797.4109497070312
+  ]
+ },
+ {
+  "id": 95282428,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.328870024139965,
+  "metres": 143.2,
+  "length": 145.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   573.733642578125,
+   -920.8692626953125
+  ]
+ },
+ {
+  "id": 95282433,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.345090004259325,
+  "metres": 21.3,
+  "length": 23.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   373.5506286621094,
+   -777.2449340820312
+  ]
+ },
+ {
+  "id": 95282435,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3186033101594323,
+  "metres": 94.2,
+  "length": 96.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   457.8472900390625,
+   -789.3989868164062
+  ]
+ },
+ {
+  "id": 95282439,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3384298283217255,
+  "metres": 112.4,
+  "length": 114.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   288.980712890625,
+   -888.8623046875
+  ]
+ },
+ {
+  "id": 95282440,
+  "name": "",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3108143256438005,
+  "metres": 236.3,
+  "length": 238.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   207.18850708007812,
+   -767.6527099609375
+  ]
+ },
+ {
+  "id": 95282442,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3202639562916807,
+  "metres": 19.6,
+  "length": 21.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   373.79705810546875,
+   -795.216064453125
+  ]
+ },
+ {
+  "id": 95282443,
+  "name": "",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.353699454428658,
+  "metres": 137,
+  "length": 139.4,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   451.80548095703125,
+   -688.9066162109375
+  ]
+ },
+ {
+  "id": 95282444,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.303129042046105,
+  "metres": 63.6,
+  "length": 65.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   350.02508544921875,
+   -836.1770629882812
+  ]
+ },
+ {
+  "id": 95282445,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.323845489450273,
+  "metres": 33.1,
+  "length": 35.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   421.0762634277344,
+   -686.72314453125
+  ]
+ },
+ {
+  "id": 95282446,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.361547694811678,
+  "metres": 94.9,
+  "length": 97.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   364.67022705078125,
+   -788.5364379882812
+  ]
+ },
+ {
+  "id": 95282448,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3239623270105083,
+  "metres": 33.7,
+  "length": 35.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   582.5392456054688,
+   -962.4583740234375
+  ]
+ },
+ {
+  "id": 95282449,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3065506489556293,
+  "metres": 93.8,
+  "length": 96.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   396.02728271484375,
+   -664.6031494140625
+  ]
+ },
+ {
+  "id": 95282450,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3546161379125907,
+  "metres": 100.2,
+  "length": 102.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   459.9468078613281,
+   -752.1118774414062
+  ]
+ },
+ {
+  "id": 95282453,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.320377430605176,
+  "metres": 95,
+  "length": 97.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   426.36187744140625,
+   -859.5670776367188
+  ]
+ },
+ {
+  "id": 95282454,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.328484514444528,
+  "metres": 236.7,
+  "length": 239.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   337.8401184082031,
+   -704.1871948242188
+  ]
+ },
+ {
+  "id": 95282455,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3157643981065554,
+  "metres": 67.8,
+  "length": 70.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   431.9432067871094,
+   -676.614013671875
+  ]
+ },
+ {
+  "id": 95282456,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.33894513237783,
+  "metres": 33.1,
+  "length": 35.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   233.1983184814453,
+   -832.0704345703125
+  ]
+ },
+ {
+  "id": 95282458,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3025369226706434,
+  "metres": 93.7,
+  "length": 96,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   323.3142395019531,
+   -899.318359375
+  ]
+ },
+ {
+  "id": 95282460,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3414780351076585,
+  "metres": 20.3,
+  "length": 22.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   261.2641296386719,
+   -771.95849609375
+  ]
+ },
+ {
+  "id": 95282461,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.341656727747398,
+  "metres": 21.1,
+  "length": 23.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   355.40313720703125,
+   -808.6972045898438
+  ]
+ },
+ {
+  "id": 95282465,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.365301069619395,
+  "metres": 124.1,
+  "length": 126.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   217.77244567871094,
+   -858.2576293945312
+  ]
+ },
+ {
+  "id": 95282468,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3170087046062973,
+  "metres": 29.9,
+  "length": 32.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   289.83001708984375,
+   -864.86962890625
+  ]
+ },
+ {
+  "id": 95282469,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3278235911652345,
+  "metres": 29,
+  "length": 31.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   242.25308227539062,
+   -801.9017944335938
+  ]
+ },
+ {
+  "id": 95282476,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3385350313242337,
+  "metres": 104.2,
+  "length": 106.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   454.97454833984375,
+   -719.3919677734375
+  ]
+ },
+ {
+  "id": 95282478,
+  "name": "",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3056567103776,
+  "metres": 54.4,
+  "length": 56.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   255.1063995361328,
+   -739.8765258789062
+  ]
+ },
+ {
+  "id": 95282480,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.332311496847724,
+  "metres": 19.6,
+  "length": 21.9,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   367.19586181640625,
+   -754.1250610351562
+  ]
+ },
+ {
+  "id": 95282482,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3115490122187508,
+  "metres": 104.4,
+  "length": 106.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   397.0783996582031,
+   -882.15185546875
+  ]
+ },
+ {
+  "id": 95282484,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.36765162484296,
+  "metres": 51.8,
+  "length": 54.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   559.5619506835938,
+   -1050.099609375
+  ]
+ },
+ {
+  "id": 95282484,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.305555651826024,
+  "metres": 134,
+  "length": 136.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   572.0358276367188,
+   -1000.900146484375
+  ]
+ },
+ {
+  "id": 95282487,
+  "name": "",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.347567428424356,
+  "metres": 168,
+  "length": 170.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   582.7596435546875,
+   -921.6255493164062
+  ]
+ },
+ {
+  "id": 95282489,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.331911509163404,
+  "metres": 35.6,
+  "length": 38,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   358.9696044921875,
+   -889.25146484375
+  ]
+ },
+ {
+  "id": 95282490,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.304203866917118,
+  "metres": 8.2,
+  "length": 10.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   576.6438598632812,
+   -1000.940185546875
+  ]
+ },
+ {
+  "id": 95282491,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3356593103647594,
+  "metres": 38.4,
+  "length": 40.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   574.2681274414062,
+   -998.6454467773438
+  ]
+ },
+ {
+  "id": 95282493,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3481470212345523,
+  "metres": 121.4,
+  "length": 123.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   257.7712097167969,
+   -871.2774658203125
+  ]
+ },
+ {
+  "id": 95282494,
+  "name": "",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3616582584146983,
+  "metres": 87.1,
+  "length": 89.4,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   335.7613830566406,
+   -702.1785278320312
+  ]
+ },
+ {
+  "id": 95282495,
+  "name": "",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.342497614362172,
+  "metres": 228.2,
+  "length": 230.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   362.06378173828125,
+   -900.8982543945312
+  ]
+ },
+ {
+  "id": 95344267,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.310099889550842,
+  "metres": 61.6,
+  "length": 64,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   504.14569091796875,
+   -643.3054809570312
+  ]
+ },
+ {
+  "id": 101584384,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3026504934466097,
+  "metres": 67.7,
+  "length": 70.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   222.3573760986328,
+   -838.2738037109375
+  ]
+ },
+ {
+  "id": 101584395,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.349978502337017,
+  "metres": 48.3,
+  "length": 50.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   184.2748565673828,
+   -893.6480712890625
+  ]
+ },
+ {
+  "id": 172394146,
+  "name": "Båtsman Kapers Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.358957895963204,
+  "metres": 33.6,
+  "length": 36.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   87.745849609375,
+   -428.835693359375
+  ]
+ },
+ {
+  "id": 172394163,
+  "name": "Plockerotegatan",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3653793068101185,
+  "metres": 159.6,
+  "length": 162.2,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   198.10797119140625,
+   -496.661865234375
+  ]
+ },
+ {
+  "id": 175792615,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3395150998006105,
+  "metres": 9.9,
+  "length": 12.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   461.2841796875,
+   -729.132568359375
+  ]
+ },
+ {
+  "id": 175792642,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.324373637090237,
+  "metres": 41.2,
+  "length": 43.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   515.0947265625,
+   -627.9458618164062
+  ]
+ },
+ {
+  "id": 288039047,
+  "name": "Båtsman Hisings Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.330228941108355,
+  "metres": 101.6,
+  "length": 104.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -74.6440200805664,
+   -575.431396484375
+  ]
+ },
+ {
+  "id": 288039048,
+  "name": "Båtsman Långs Gata",
+  "kind": "residential",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3151209829371853,
+  "metres": 185.3,
+  "length": 187.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   113.55110931396484,
+   -775.767578125
+  ]
+ },
+ {
+  "id": 351881775,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3122363900123113,
+  "metres": 31.8,
+  "length": 34.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -58.54053497314453,
+   -552.042236328125
+  ]
+ },
+ {
+  "id": 351881776,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.324189682789853,
+  "metres": 35.6,
+  "length": 38.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -38.909664154052734,
+   -565.6539916992188
+  ]
+ },
+ {
+  "id": 826453070,
+  "name": "Fredenslundsvägen",
+  "kind": "unclassified",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3554062377260414,
+  "metres": 126.9,
+  "length": 129.3,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   583.4188232421875,
+   -543.655029296875
+  ]
+ },
+ {
+  "id": 949730528,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 1.9400180517843668,
+  "metres": 3.4,
+  "length": 5.4,
+  "missing": 0,
+  "gap": 1.9,
+  "end": [
+   -28.672883987426758,
+   -861.0314331054688
+  ]
+ },
+ {
+  "id": 949730529,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3237891442727148,
+  "metres": 7.7,
+  "length": 10,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -45.7861213684082,
+   -884.6170043945312
+  ]
+ },
+ {
+  "id": 949730530,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.332550464484441,
+  "metres": 8,
+  "length": 10.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -76.63785552978516,
+   -880.7976684570312
+  ]
+ },
+ {
+  "id": 949730569,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3109761469885597,
+  "metres": 4.2,
+  "length": 6.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -46.886940002441406,
+   -783.0609741210938
+  ]
+ },
+ {
+  "id": 949730571,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3617896826219966,
+  "metres": 9.3,
+  "length": 11.7,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   24.970415115356445,
+   -801.8421020507812
+  ]
+ },
+ {
+  "id": 949730627,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3461298225266165,
+  "metres": 30.7,
+  "length": 33,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   88.4057846069336,
+   -426.5093688964844
+  ]
+ },
+ {
+  "id": 949730628,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3626860752958625,
+  "metres": 17.2,
+  "length": 19.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   88.48200988769531,
+   -405.946044921875
+  ]
+ },
+ {
+  "id": 949730629,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.330605313072522,
+  "metres": 21,
+  "length": 23.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   102.89437103271484,
+   -392.0205993652344
+  ]
+ },
+ {
+  "id": 949730632,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3619464764259064,
+  "metres": 11.5,
+  "length": 14.5,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   158.2774200439453,
+   -423.0442810058594
+  ]
+ },
+ {
+  "id": 949730640,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.310960215243919,
+  "metres": 41.3,
+  "length": 43.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   40.90333557128906,
+   -443.06060791015625
+  ]
+ },
+ {
+  "id": 949730642,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.311638594333252,
+  "metres": 49.5,
+  "length": 51.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -6.419588088989258,
+   -472.054443359375
+  ]
+ },
+ {
+  "id": 949730653,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3684153479919643,
+  "metres": 84.3,
+  "length": 86.9,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   55.046974182128906,
+   -408.6324768066406
+  ]
+ },
+ {
+  "id": 949730654,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.366703751798272,
+  "metres": 33.7,
+  "length": 36.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   47.41270446777344,
+   -400.0038146972656
+  ]
+ },
+ {
+  "id": 949730664,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3308540738778865,
+  "metres": 44.7,
+  "length": 47.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   103.43511962890625,
+   -629.0051879882812
+  ]
+ },
+ {
+  "id": 949730683,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3280149210577994,
+  "metres": 28.9,
+  "length": 31.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   304.80743408203125,
+   -528.1142578125
+  ]
+ },
+ {
+  "id": 949733767,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.340938169100979,
+  "metres": 62.9,
+  "length": 65.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   194.89747619628906,
+   -599.4193115234375
+  ]
+ },
+ {
+  "id": 1019047304,
+  "name": "",
+  "kind": "track",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3087715661845207,
+  "metres": 57.3,
+  "length": 59.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   484.2246398925781,
+   -598.1819458007812
+  ]
+ },
+ {
+  "id": 1059644045,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.350671073735673,
+  "metres": 21.7,
+  "length": 24.1,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   65.38906860351562,
+   -603.588623046875
+  ]
+ },
+ {
+  "id": 1059644046,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.320567060961775,
+  "metres": 30.3,
+  "length": 32.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   50.747833251953125,
+   -577.4480590820312
+  ]
+ },
+ {
+  "id": 1119719661,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.347614531273609,
+  "metres": 49.4,
+  "length": 51.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   501.83087158203125,
+   -841.4998779296875
+  ]
+ },
+ {
+  "id": 1119719662,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3404131733253815,
+  "metres": 96.7,
+  "length": 99.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   519.435546875,
+   -793.4204711914062
+  ]
+ },
+ {
+  "id": 1214005487,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.345724779359203,
+  "metres": 31.4,
+  "length": 33.7,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   40.74122619628906,
+   -654.977783203125
+  ]
+ },
+ {
+  "id": 1263295985,
+  "name": "Plockerotegatan",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.316312036197806,
+  "metres": 18,
+  "length": 20.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -62.018062591552734,
+   -304.2318420410156
+  ]
+ },
+ {
+  "id": 1263295987,
+  "name": "Plockerotegatan",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3531218060453543,
+  "metres": 52.2,
+  "length": 54.6,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   -36.718109130859375,
+   -345.6407470703125
+  ]
+ },
+ {
+  "id": 1318158157,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.320427808312737,
+  "metres": 35.8,
+  "length": 38.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -31.7620849609375,
+   -422.9573059082031
+  ]
+ },
+ {
+  "id": 1450412785,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3589195197650152,
+  "metres": 9.4,
+  "length": 11.8,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   30.79216766357422,
+   -806.308349609375
+  ]
+ },
+ {
+  "id": 1450412786,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3274307659716444,
+  "metres": 6.5,
+  "length": 8.8,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   5.0548624992370605,
+   -838.767578125
+  ]
+ },
+ {
+  "id": 1450412787,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.316300185031094,
+  "metres": 6,
+  "length": 8.3,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -7.856792449951172,
+   -840.8631591796875
+  ]
+ },
+ {
+  "id": 1450412788,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3332930518661037,
+  "metres": 7.2,
+  "length": 9.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -40.30283737182617,
+   -868.6898193359375
+  ]
+ },
+ {
+  "id": 1559867930,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3072173508632408,
+  "metres": 9.9,
+  "length": 12.2,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   244.21778869628906,
+   -487.5528564453125
+  ]
+ },
+ {
+  "id": 1559867931,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3275587559729947,
+  "metres": 5.8,
+  "length": 8.1,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   275.9361572265625,
+   -513.4249267578125
+  ]
+ },
+ {
+  "id": 1559867932,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3526423234334763,
+  "metres": 39.1,
+  "length": 41.4,
+  "missing": 0,
+  "gap": 2.4,
+  "end": [
+   284.4604187011719,
+   -535.65673828125
+  ]
+ },
+ {
+  "id": 1559873700,
+  "name": "",
+  "kind": "service",
+  "access": false,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3274030297690125,
+  "metres": 21.2,
+  "length": 23.6,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   10.464879989624023,
+   -614.597900390625
+  ]
+ },
+ {
+  "id": 1559886651,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.1400316491192073,
+  "metres": 3.8,
+  "length": 5.9,
+  "missing": 0,
+  "gap": 2.1,
+  "end": [
+   -79.72703552246094,
+   -782.4963989257812
+  ]
+ },
+ {
+  "id": 1559886652,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3371695044254532,
+  "metres": 14.2,
+  "length": 16.5,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -20.189273834228516,
+   -782.9754638671875
+  ]
+ },
+ {
+  "id": 1559886653,
+  "name": "",
+  "kind": "service",
+  "access": true,
+  "pass": true,
+  "backs": 0,
+  "endpoint": 2.3098210546266866,
+  "metres": 7.1,
+  "length": 9.4,
+  "missing": 0,
+  "gap": 2.3,
+  "end": [
+   -81.7200927734375,
+   -772.3793334960938
+  ]
+ }
+]

@@ -1,0 +1,92 @@
+Backatorp · Steg E · 22 december 2026 · Avgränsat lokalt prov
+Original från Hämtade filer, SHA-256 6f24984e0e6baea26a01dd639d045958d28a22b7d74115c97c5c411fdaeb9fd0
+Inga verkliga ion-anrop. Programvaruprestanda ska inte redovisas.
+Nya prov med aktuella källor. Nät, leverantörssvar, rasterprov och loggor simuleras.
+✔ E1. Källkod utan incheckad nyckel eller kartbitar (77.315667ms)
+✔ E2. Inga service workers, ingen lagring eller förhandsladdning av kartbitar (1.396625ms)
+✔ E3. Ingen förfrågan utan nyckel, på lokal dator eller fel domän (1.381958ms)
+✔ E4. Ett anrop för asset 2275207, ett rotanrop, återanvänd session och ingen cache (31.38ms)
+✔ E5. Separat ion-biljett till rätt värd, ingen vidarebefordran (0.393125ms)
+✔ E6. Kvot, nekad åtkomst, inget innehåll eller avbrott ger reserv utan omstart (0.732333ms)
+✔ E7. Synliga källtexter, vanligast först och utan dubbletter (0.0885ms)
+✔ E8. Riktning, högre detaljnivå och separata grafiklager (0.3875ms)
+✔ E9. Endast verifierad hårdvara mäter publiceringsgränsen (0.740167ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 190.265667
+Godkänt rasterprov med 0,5 m, lucka och RH 2000.
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+Loggor saknas (BadZipFile). Spelet använder reservgrafik.
+Loggor saknas (ValueError). Spelet använder reservgrafik.
+Loggor saknas (ValueError). Spelet använder reservgrafik.
+Three r180 och NASA-AMMOS 0.5.5 ur leverantörernas källor. SWEN17_RH2000 från PROJ-data.
+✔ E12. SWEN17_RH2000 och ECEF vid origo och fyra OSM-hörn (0.78925ms)
+✔ E13. RH 2000 med 0,5 m pixlar, AWS vid hål eller utanför (0.163791ms)
+✔ E10. Verklig 3d-tiles-renderer, syntetisk scen, synliga källor och avslut (18.974208ms)
+✔ E11. Rotfel och avbruten detaljhämtning stänger strömmen utan nya anrop (1.786458ms)
+✔ E14. En tom scen med källtext räcker inte för att dölja reservgrafiken (1.793ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 163.829125
+Separat körprov, bearbetade data från 2329 jämförda med OSM 0058. Rapier 0.19.0.
+Körlinjer framräknade i ett tillfälligt JS-verktyg enligt motsvarande principer som i tests/lanes.py.
+Ground data size 722402
+Elevation interval and origin, m: 1.71 88.5 64.57
+Bounds [([-783.22, 560.45], [-783.22, 560.45]), ([586.2, 561.11], [586.2, 561.11]), ([586.71, -1053.8], [586.71, -1053.8]), ([-782.17, -1054.46], [-782.17, -1054.46])]
+Buildings in 0058 vs 2329 1184 1184 1184
+Building fields compared 10656 values changed 0
+building 1184 vertices 5628 max_error 0.0 missing_tags 0 mismatch 0 wrong name/type 0 []
+highway 808 vertices 6412 max_error 0.0 missing_tags 0 mismatch 0 wrong name/type 0 []
+OSM lamps positions 937 937
+derived/world/map.json ab91110ca8df59fdecd8e8a99249af87095034a35e9b7bc310db24bec4002201
+derived/world/ground.bin 2d9c1ae1bc8f1dc98a68c3e7607f852ab49449e0a3f40576a65512b79006c3c5
+using deprecated parameters for the initialization function; pass a single object instead
+✔ E15. Första E med OSM-block, inga påhittade träd eller extrabilar i 3D (138.08125ms)
+using deprecated parameters for the initialization function; pass a single object instead
+Bot 747 747 [ 18.068552017211914, -9.142030715942383 ] undefined 2525 m
+✔ Rapier testbil via Grås, Plockerotegatan, skolans tillfart, Skälltorpsvägen och hem (501.424375ms)
+using deprecated parameters for the initialization function; pass a single object instead
+Största positiva glapp under husvägg 0.07028871509803025
+✔ Start, mark, garage, infart och första E (25.3685ms)
+✔ Önskade platser, gatunamn och kartfiler (0.382041ms)
+✔ Mjuk kant (4.107208ms)
+✔ Markkontakt under väggar och träd, även kring genomgångar (48.483625ms)
+✔ Ett garage, husets nordvägg och häcken stoppar spelaren (10.190917ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 675.728167
+✔ Husregistret bär alla originalpolygoner, källa och säkerhet (21.495958ms)
+✔ Blender GLB och KTX2 i rätt format och upplösning (44.086125ms)
+✔ Fem detaljvyer och tjugo fasta vyer på 1,63 meter (0.504417ms)
+✔ Takpannor ligger på varje verkligt takfall och högst 36 mm över ytan (97.202709ms)
+✔ Portar med känd anslutning sitter på infartens slutpunkt (7.726083ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 213.51525
+road-runs 454/454 väg-ID, 455/455 körsträckor 25202 m
+photo-roads 454/454 väg-ID, 455/455 körsträckor 25202 m
+Pausat: två prov som kräver nygenererade kanttexturer, komplett npm- och Python-bygge, Chrome, extern uppkoppling, Pages och bildkontroll.
