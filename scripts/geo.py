@@ -4,6 +4,8 @@ import hashlib
 import http.client
 import io
 import json
+import math
+from collections import Counter
 import tempfile
 import urllib.request
 import zipfile
@@ -31,35 +33,72 @@ def swen_grid(source):
     return dict(model="SWEN17_RH2000", sha256=SWEN, lon=11.92, lat=57.79, dx=.02, dy=.01, points=points)
 
 
-def copy_raster(image, mosaic):
+def world_origin(raw):
+    # Göteborg's companion TFW gives the *centre* of the first pixel.
+    try:
+        a, d, b, e, x, y = map(float, raw.decode('utf-8-sig').split())
+    except ValueError:
+        return None
+    values = (a, d, b, e, x, y)
+    if not all(map(math.isfinite, values)):
+        return None
+    if any(abs(v - ref) > 1e-7 for v, ref in zip(values, (.5, 0, 0, -.5))):
+        return None
+    return x - .25, y + .25
+
+
+def copy_raster(image, mosaic, origin=None):
     tags = image.tag_v2
-    if 33550 not in tags or 33922 not in tags or tags[33550][:2] != (.5, .5):
-        return
-    i, j, _, e, n, _ = tags[33922][:6]
     keys = tags.get(34735, ())
     codes = {keys[k]: keys[k+3] for k in range(4, len(keys)-3, 4)}
     if codes.get(3072, 3007) not in (3007, 32767):
-        return
-    shift = .5 if codes.get(1025) == 2 else 0
-    left, top = round(2*(e-WEST)-i-shift), round(2*(NORTH-n)-j-shift)
+        return 'annat EPSG ' + str(codes[3072])
+    if origin is None:
+        scale = tags.get(33550, ())
+        if len(scale) < 2 or any(abs(v - .5) > 1e-7 for v in scale[:2]) or 33922 not in tags:
+            return 'saknar placering'
+        i, j, _, e, n, _ = tags[33922][:6]
+        shift = .25 if codes.get(1025) == 2 else 0
+        origin = e - .5*i - shift, n + .5*j + shift
+    left, top = round(2*(origin[0]-WEST)), round(2*(NORTH-origin[1]))
     x, y = max(left, 0), max(top, 0)
     right, bottom = min(left+image.width, WIDTH), min(top+image.height, HEIGHT)
     if right <= x or bottom <= y:
-        return
+        return 'utanför'
     region = np.asarray(image.crop((x-left, y-top, right-left, bottom-top)), dtype=np.float64)
     nodata = float(str(tags.get(42113, "nan")).strip("\x00"))
     valid = np.isfinite(region) & (region != nodata) & (region > -20) & (region < 300)
     mosaic[y:bottom, x:right][valid] = np.rint(region[valid]*100).astype('<i2')
+    return 'använd' if valid.any() else 'utan höjdvärden'
 
 
 def extract(archive):
     grid = np.full((HEIGHT, WIDTH), NODATA, dtype='<i2')
+    counts = Counter()
     with zipfile.ZipFile(archive) as z:
+        worlds = {item.filename[:-4].casefold(): item for item in z.infolist()
+                  if item.filename.lower().endswith('.tfw') and item.file_size < 1024}
         for member in z.infolist():
             if not member.filename.lower().endswith(('.tif', '.tiff')) or member.file_size > 40_000_000:
                 continue
+            sidecar = worlds.get(member.filename.rsplit('.', 1)[0].casefold())
+            origin = world_origin(z.read(sidecar)) if sidecar else None
+            # Each official raster is 1 km square. Do not decode distant cells.
+            if origin:
+                east, north = origin
+                if (east + 1000 <= WEST or east >= WEST + WIDTH/2 or
+                        north <= NORTH - HEIGHT/2 or north - 1000 >= NORTH):
+                    counts['utanför'] += 1
+                    continue
             with Image.open(io.BytesIO(z.read(member))) as image:
-                copy_raster(image, grid)
+                if not counts['lästa TIFF']:
+                    print('Rasterprov', member.filename, image.size, image.mode, 'TFW', origin,
+                          'GeoTIFF', image.tag_v2.get(33550), image.tag_v2.get(33922))
+                counts['lästa TIFF'] += 1
+                counts[copy_raster(image, grid, origin)] += 1
+        print('Höjdrutor', dict(counts), 'TFW-filer', len(worlds))
+        if not counts['lästa TIFF']:
+            print('Filtyper', Counter(Path(n).suffix for n in z.namelist()).most_common(10))
     return grid
 
 

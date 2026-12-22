@@ -8,6 +8,15 @@ Resultat för den aktuella versionen finns i GitHub Actions under Steg E.
 Lokalt har källkontrollen, E1–E9 och tre Python-prov av källtexter passerat.
 Samtliga tidigare testfiler har jämförts med nattversionen utan ändringar.
 
+## Testomgång 1 · GitHub Actions 50988185410
+
+Källkontroll mot GitHub-hemligheten, 28 av 28 Node-prov, fyra Python-prov,
+kartgranskning, 455 av 455 körningar i vardera läget, typkontroll, bygge och
+offlineexport godkända. Båda loggorna hämtade. Ubuntu 26.04 stöddes inte av
+Playwright 1.56.1. Webbläsarproven återstår i nästa körning på Ubuntu 24.04.
+Höjdmodellen gav noll användbara värden och AWS-reserven aktiverades.
+Inläsningen kompletteras med Göteborgs TFW-filer och separat placeringsprov.
+
 ## Pausat
 
 - Direktöverföring av home.glb (17 083 444 byte) stoppades två gånger av

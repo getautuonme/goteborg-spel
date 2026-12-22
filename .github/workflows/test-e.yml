@@ -11,7 +11,7 @@ permissions:
 jobs:
   test:
     if: github.repository == 'getautuonme/goteborg-spel' && github.ref == 'refs/heads/main' && github.event.repository.private == false
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v6
@@ -44,6 +44,7 @@ jobs:
         run: |
           python -B tests/credits.py
           python -B tests/city.py
+          python -B tests/city-worldfile.py
       - name: Bygg spelvärlden från källdata
         id: data
         if: ${{ !cancelled() && steps.deps.outcome == 'success' }}

@@ -12,7 +12,7 @@ jobs:
       contents: read
       pages: read
     if: github.repository == 'getautuonme/goteborg-spel' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v6
@@ -35,6 +35,7 @@ jobs:
           python scripts/audit.py
           python -B tests/credits.py
           python -B tests/city.py
+          python -B tests/city-worldfile.py
           python scripts/credits.py
           python scripts/geo.py --download
           npm test
@@ -68,7 +69,7 @@ jobs:
           path: dist
   publish:
     needs: test
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write
@@ -82,7 +83,7 @@ jobs:
         uses: actions/deploy-pages@v4
   verify:
     needs: publish
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6

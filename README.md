@@ -20,6 +20,7 @@ npm run data
 python3 scripts/audit.py
 python3 scripts/geo.py
 python3 -B tests/city.py
+python3 -B tests/city-worldfile.py
 python3 -B tests/credits.py
 npm test
 npm run build
