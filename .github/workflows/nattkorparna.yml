@@ -31,8 +31,16 @@ jobs:
           python3 - <<'PY'
           import base64, gzip, hashlib, json, re
           from pathlib import Path
-          page = Path("dist/index.html").read_bytes()
-          assert hashlib.sha256(page).hexdigest() == "dbdb67b6d59cb19e1d8777680ba939535490b8eab2fb7ede209d77e3943a6284"
+          # Reuse the unchanged 75 assets in the original verified release.
+          base = Path("dist/index.html").read_bytes()
+          assert hashlib.sha256(base).hexdigest() == "dbdb67b6d59cb19e1d8777680ba939535490b8eab2fb7ede209d77e3943a6284"
+          marker = b'<script id="payload" type="application/json">'
+          prefix = Path("web/nattkorparna/shell.html.gz").read_bytes()
+          assert hashlib.sha256(prefix).hexdigest() == "652338b63a73e1b2505badc753b0351d78a5ee6bcd5cfbeff2746b9c690baeb4"
+          page = gzip.decompress(prefix) + marker + base.split(marker, 1)[1]
+          assert b"Backaligan" in page and b"Hej Svenne" in page
+          Path("dist/index.html").write_bytes(page)
+          assert hashlib.sha256(page).hexdigest() == "35ae811f11aded1887be4255d45e09ee6f1ea9a809b9fdb699c1e276b1e9aa4b"
           assert hashlib.sha256(Path("dist/credits.txt").read_bytes()).hexdigest() == "c639c6a6f423fdcd764c18640c958029bea66471b8a0337841b489e5aaff979d"
           assert b"connect-src blob: data:;" in page
           def check_offline(data):
@@ -48,7 +56,7 @@ jobs:
           modules = gzip.decompress(base64.b64decode(page.split(b"new TextDecoder().decode(await decode('", 1)[1].split(b"'", 1)[0]))
           check_offline(modules)
           sources = json.loads(modules)
-          assert all("sommar/src/"+m+".ts" in sources for m in ("main","byte","fynd","uppdrag","fyndmodell"))
+          assert all("sommar/src/"+m+".ts" in sources for m in ("main","byte","fynd","uppdrag","fyndmodell","ligamopeder","moteld"))
           assert b"ELIMINERAD" in page or b"ELIMINERAD" in modules
           print("Backatorp OK", len(entries), "assets", len(sources), "modules")
           PY
@@ -81,7 +89,7 @@ jobs:
             url="https://getautuonme.github.io/goteborg-spel/"
             if curl -fsSL --max-time 50 "${url}?v=$GITHUB_SHA" -o index.html && \
                curl -fsSL --max-time 15 "${url}credits.txt?v=$GITHUB_SHA" -o credits.txt && \
-               echo "dbdb67b6d59cb19e1d8777680ba939535490b8eab2fb7ede209d77e3943a6284  index.html" | sha256sum -c - && \
+               echo "35ae811f11aded1887be4255d45e09ee6f1ea9a809b9fdb699c1e276b1e9aa4b  index.html" | sha256sum -c - && \
                echo "c639c6a6f423fdcd764c18640c958029bea66471b8a0337841b489e5aaff979d  credits.txt" | sha256sum -c -; then
               exit 0
             fi
