@@ -34,9 +34,17 @@ export function createLayer(world:T.Group,camera:T.PerspectiveCamera,renderer:T.
  tiles.group.matrix.copy(geo.matrix)
  tiles.group.matrixWorldNeedsUpdate=true
  world.add(tiles.group)
- let closed=false
+ let closed=false,manifests=0,models=0,updates=0,elapsedMs=0
+ const started=performance.now()
+ // Renderer events, never URLs, payloads or tile identifiers.
+ tiles.addEventListener('load-tileset',({tileset})=>{
+  if(!closed&&tileset){manifests++;state.progress(performance.now())}
+ })
+ tiles.addEventListener('load-model',()=>{
+  if(!closed){models++;state.progress(performance.now())}
+ })
  const visible=new Map<object,string>(),drawable=new WeakSet<object>()
- const stop=(e:any)=>state.fail(e?.reason||'offline')
+ const stop=(e:any)=>state.fail(e?.reason||(e?.name==='TimeoutError'?'timeout':'offline'))
  tiles.registerPlugin({
   name:'BackatorpIon',
   // Call the renderer's normal root parser once. Handle network errors here, before
@@ -61,7 +69,7 @@ export function createLayer(world:T.Group,camera:T.PerspectiveCamera,renderer:T.
    })
   }
  })
- tiles.addEventListener('load-error',()=>state.fail('offline'))
+ tiles.addEventListener('load-error',()=>state.fail('decode'))
  let line='',changed=false,lastShown=0
  tiles.addEventListener('tile-visibility-change',({tile,visible:show})=>{
   if(show&&drawable.has(tile))visible.set(tile,(tile as VisibleTile).engineData?.metadata?.asset?.copyright||'')
@@ -88,15 +96,18 @@ export function createLayer(world:T.Group,camera:T.PerspectiveCamera,renderer:T.
     if(line)showCredits(line)
     changed=false
    }
-   const mode=state.frame(performance.now(),visible.size>0,line.length>0)
+   const now=performance.now()
+   elapsedMs=Math.round(now-started);updates++
+   const mode=state.frame(now,visible.size>0,line.length>0)
    // Keep the last attributed frame across a brief LOD change, without switching physics.
-   if(mode==='loading'&&tiles.group.visible&&performance.now()-lastShown<450)return null
-   if(mode==='google')lastShown=performance.now()
+   if(mode==='loading'&&tiles.group.visible&&now-lastShown<450)return null
+   if(mode==='google')lastShown=now
    tiles.group.visible=mode==='google'
    if(mode!=='google'&&mode!=='loading'){close();notice(mode as Source)}
    return tiles.group.visible
   }catch{close();notice('offline');return false}
  }
  return {ground:geo.ground,source:geo.source,update,close,
-  stats:()=>({visible:visible.size,complete:tiles.loadProgress===1,shown:tiles.group.visible})}
+  stats:()=>({visible:visible.size,complete:!closed&&tiles.group.visible&&tiles.loadProgress===1,
+   shown:tiles.group.visible,manifests,models,updates,elapsedMs})}
 }

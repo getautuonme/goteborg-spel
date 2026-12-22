@@ -8,7 +8,10 @@ export const errors={
  denied:'Cesium nekade åtkomst.',
  offline:'3D-tjänsten svarar inte.',
  expired:'3D-sessionen har gått ut.',
- area:'3D-täckning saknas här.',
+ area:'3D-vyn är inte tillgänglig här.',
+ timeout:'3D-laddningen tog för lång tid.',
+ manifest:'Ogiltig startfil för 3D.',
+ decode:'3D-innehållet kunde inte läsas.',
  geo:'Höjdunderlag saknas.',
  source:'Källuppgifter för 3D saknas.'
 }
@@ -83,8 +86,11 @@ export function makeSession(href,request=fetch){
     headers:external?{}:{Authorization:'Bearer '+asset.accessToken}})
    if(!res.ok||res.status===204)throw statusError(reason(res.status))
    if(first){
-    const json=await res.json()
-    if(!json?.root)throw statusError('area')
+    const json=await res.json().catch(e=>{
+     if(e instanceof SyntaxError)throw statusError('manifest')
+     throw e
+    })
+    if(!json?.root||typeof json.root!=='object'||Array.isArray(json.root))throw statusError('manifest')
     if(external)session=sessionId(json)
     return json
    }

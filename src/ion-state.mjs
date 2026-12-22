@@ -1,12 +1,25 @@
-// Only renderer visibility and attribution events affect the mode. Never inspect tile geometry.
+// An empty viewport can mean that the renderer is still traversing subtrees.
+// Only completed work extends startup. Requests, frames and retries do not.
+const idleLimit=35000,startupLimit=90000,gapLimit=7000
 export function streamState(){
- let emptySince=null,terminal='',displayed=false
+ let emptySince=null,lastProgress=null,terminal='',displayed=false
  return {
   fail(why){terminal||=why||'offline'},
+  progress(now){
+   if(!terminal&&!displayed)lastProgress=now
+  },
   frame(now,visible,attributed){
-   if(!terminal&&visible&&attributed){emptySince=null;displayed=true;return 'google'}
+   if(terminal)return terminal
+   if(visible&&attributed){emptySince=null;displayed=true;return 'google'}
    emptySince??=now
-   if(now-emptySince>(displayed?7000:35000))terminal||=visible?'source':'area'
+   const elapsed=now-emptySince
+   if(displayed){
+    if(elapsed>gapLimit)terminal=visible?'source':'area'
+   }else if(visible){
+    if(elapsed>idleLimit)terminal='source'
+   }else if(elapsed>=startupLimit||now-(lastProgress??emptySince)>idleLimit){
+    terminal='timeout'
+   }
    return terminal||'loading'
   }
  }

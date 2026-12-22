@@ -1,5 +1,6 @@
 /** One page, one game, at most one live session. No tile extraction or network recording. */
 import {chromium} from 'playwright'
+import {streamReport} from './stream-report.mjs'
 import {endpoint,pages} from '../src/ion-session.mjs'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -14,7 +15,12 @@ try{
  let ion=0,roots=0,success=false,pageErrors=0,referrer=false
  page.on('pageerror',()=>pageErrors++)
  page.on('console',m=>{if(m.type()==='error')pageErrors++})
+ const report=streamReport()
+ if(live)page.on('requestfailed',req=>{
+  if(req.method()==='GET')report.observe(req.url(),0)
+ })
  page.on('response',res=>{
+  if(live&&res.request().method()==='GET')report.observe(res.url(),res.status())
   if(res.url()===endpoint&&res.request().method()==='GET'){
    success=res.ok()
    referrer=res.request().headers().referer===pages
@@ -38,9 +44,17 @@ try{
  })
  if(!live)fs.writeFileSync('results/renderer.json',JSON.stringify({renderer:gpu||''}))
  if(live){
-  await page.waitForFunction(()=>window.stepE.read().google||document.querySelector('#reason').textContent.startsWith('Reservgrafik'),null,{timeout:140000})
+  try{
+   await page.waitForFunction(()=>window.stepE.read().google||document.querySelector('#reason').textContent.startsWith('Reservgrafik'),null,{timeout:140000})
+  }finally{
+   const sample=await page.evaluate(()=>({
+    layer:window.stepE.read().layer,reason:document.querySelector('#reason').textContent
+   })).catch(()=>null)
+   const summary={...report.snapshot(sample?.layer,sample?.reason),ion,roots,referrer,pageErrors}
+   console.log('3D-kontroll',JSON.stringify(summary))
+   fs.writeFileSync(folder+'/status.json',JSON.stringify(summary))
+  }
   if(!(await state()).google){
-   console.log('Reservorsak',await page.locator('#reason').textContent())
    assert.equal(ion,1,'Ingen kontakt med ion')
    assert.fail('Google-läget kunde inte bekräftas. Kontrollera leveransens status.')
   }
