@@ -1,0 +1,29 @@
+name: Steg E – sammanfoga originalmodellen
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/transfer-e.yml']
+permissions: {}
+jobs:
+  model:
+    if: github.repository == 'getautuonme/goteborg-spel' && github.event.before == 'aeff2eb331d500be0f0f81e2c5fd8c4ee7633661' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Kontrollera tre delar och lagra den identiska modellen som ett Git-objekt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          blobs='repos/getautuonme/goteborg-spel/git/blobs'
+          for id in 91672aa8257c772cd6b932ccccdc70e316656b79 6fa029edc83ffbc21f19c0583ee662f8b185dc57 35af6d08f3b75545e710a56b5e22dcf66f7bc8d6; do
+            gh api "$blobs/$id" --jq .content | base64 --decode >> home.glb
+          done
+          echo 'e783c7d6a507847510e74f906b748cd2e96fc76c256310febc04922f4c66d240  home.glb' | sha256sum -c -
+          python3 -c 'import base64, json; print(json.dumps(dict(content=base64.b64encode(open("home.glb","rb").read()).decode(), encoding="base64")))' > "$RUNNER_TEMP/model.json"
+          result=$(gh api -X POST "$blobs" --input "$RUNNER_TEMP/model.json" --jq .sha)
+          test "$result" = '81c20fec2f5f96fad2bd3fd5b2fcc8083c1c80e7'
+          echo "Originalmodellen verifierad $result"
